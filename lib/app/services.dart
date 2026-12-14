@@ -8,6 +8,7 @@ import '../content/catalog.dart';
 import '../content/worlds.dart';
 import '../data/database.dart';
 import '../data/learning_repository.dart';
+import '../video/bundled_videos.dart';
 
 /// Gemeinsame Dienste der App.
 class AppServices {
@@ -29,6 +30,7 @@ class AppServices {
     final s = AppServices(
         repo: repo, catalog: TaskCatalog.build(), speech: speech, profile: profile);
     await s.loadAudioSettings();
+    await BundledVideos.installOnce(repo);
     return s;
   }
 
