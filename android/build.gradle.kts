@@ -22,3 +22,12 @@ subprojects {
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
+
+// Der Lint-Vitalcheck der Release-Plugins stürzt mit der aktuellen Kotlin-/AGP-Kombination
+// ab (Fehler im Lint-Werkzeug selbst, nicht im Code). Er ist für den privaten APK-Build
+// nicht nötig und wird abgeschaltet.
+subprojects {
+    tasks.matching { it.name.startsWith("lintVital") }.configureEach {
+        enabled = false
+    }
+}
