@@ -10,7 +10,12 @@ class SkillDifficulty {
     this.maxLevel = 5,
     this.upAfterCleanSuccesses = 3,
     this.downAfterStruggles = 2,
-  }) : level = startLevelForAge(ageYears).clamp(1, maxLevel);
+    int? level,
+    int cleanStreak = 0,
+    int struggleStreak = 0,
+  })  : level = (level ?? startLevelForAge(ageYears)).clamp(1, maxLevel),
+        _cleanStreak = cleanStreak, // ignore: prefer_initializing_formals
+        _struggleStreak = struggleStreak; // ignore: prefer_initializing_formals
 
   static int startLevelForAge(int ageYears) {
     if (ageYears <= 3) return 1;
@@ -23,8 +28,11 @@ class SkillDifficulty {
   final int downAfterStruggles;
 
   int level;
-  int _cleanStreak = 0;
-  int _struggleStreak = 0;
+  int _cleanStreak;
+  int _struggleStreak;
+
+  int get cleanStreak => _cleanStreak;
+  int get struggleStreak => _struggleStreak;
 
   /// [clean]: ohne Fehlversuch gelöst. [struggled]: Hilfe nötig oder nicht bewältigt.
   /// Alles dazwischen (gelöst mit Hinweis) lässt die Stufe unverändert.
