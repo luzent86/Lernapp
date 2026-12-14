@@ -44,6 +44,7 @@ dependencies:
   crypto: ^3.0.8
   file_picker: ^13.6.3
   youtube_player_iframe: ^6.0.4
+  audioplayers: ^6.8.1
 
 dev_dependencies:
   flutter_test:
@@ -63,6 +64,8 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+  assets:
+    - assets/audio/
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

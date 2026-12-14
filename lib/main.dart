@@ -10,7 +10,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await SystemChrome.setPreferredOrientations(DeviceOrientation.values);
   await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
-  final services = await AppServices.create(AppDatabase.onDevice(), DeviceSpeech());
+  final services = await AppServices.create(AppDatabase.onDevice(), RecordedSpeech());
   runApp(LerniApp(services: services));
 }
 

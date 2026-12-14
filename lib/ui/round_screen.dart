@@ -3,6 +3,8 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../audio/speech_service.dart' show successJingleAsset;
+import '../audio/ui_lines.dart';
 import '../app/round_controller.dart';
 import '../app/services.dart';
 import '../content/catalog.dart';
@@ -14,13 +16,7 @@ import 'home_screen.dart' show worldColors;
 import 'saurio.dart';
 import 'visual_widgets.dart';
 
-const _praise = [
-  'Super gemacht!',
-  'Toll! Das ist richtig!',
-  'Prima, weiter so!',
-  'Ja, genau!',
-  'Das hast du klasse gelöst!',
-];
+const _praise = praiseLines;
 
 class RoundScreen extends StatefulWidget {
   const RoundScreen({super.key, required this.services, required this.worldId});
@@ -36,6 +32,7 @@ class _RoundScreenState extends State<RoundScreen> {
   RoundController? _c;
   Map<String, int> _levels = {};
   int _praiseIndex = 0;
+  List<SpeechLine> _lastLines = const [];
   SaurioMood _mood = SaurioMood.idle;
   String _bubble = '';
   Timer? _timer;
@@ -87,8 +84,20 @@ class _RoundScreenState extends State<RoundScreen> {
       _bubble = text;
       _mood = mood;
     });
+    _lastLines = lines;
     unawaited(s.speech.speak(lines));
   }
+
+  /// Sagt den letzten Satz noch einmal (Wiederholknopf, Tipp auf Saurio).
+  void _repeat() {
+    if (_lastLines.isEmpty) return;
+    setState(() => _mood = SaurioMood.wave);
+    unawaited(s.speech.speak(_lastLines));
+  }
+
+  /// Englische Wörter der Aufgabe, damit sie bei Hilfen erneut zu hören sind.
+  List<SpeechLine> _englishOf(ChoiceTask t) =>
+      t.intro.where((l) => l.lang == 'en').toList();
 
   /// Reagiert auf Zustandsänderungen des Controllers mit Sprache und Animation.
   void _onChange() {
@@ -110,9 +119,11 @@ class _RoundScreenState extends State<RoundScreen> {
           _timer = Timer(const Duration(milliseconds: 2200), c.advance);
         case TaskFeedback.hint:
         case TaskFeedback.practiceHint:
-          _say(c.current.hint.first.text, c.current.hint, SaurioMood.nod);
+          _say(c.current.hint.first.text,
+              [...c.current.hint, ..._englishOf(c.current)], SaurioMood.nod);
         case TaskFeedback.tip:
-          _say(c.current.tip.first.text, c.current.tip, SaurioMood.nod);
+          _say(c.current.tip.first.text,
+              [...c.current.tip, ..._englishOf(c.current)], SaurioMood.nod);
         case TaskFeedback.explainAndPractice:
         case TaskFeedback.failed:
           _say(c.current.explanation.first.text, c.current.explanation, SaurioMood.nod);
@@ -122,7 +133,7 @@ class _RoundScreenState extends State<RoundScreen> {
     if (stageChanged && (c.stage == RoundStage.answering || c.stage == RoundStage.memorize)) {
       final t = c.current;
       final intro = c.isPractice
-          ? [const SpeechLine('Probieren wir noch eine ähnliche Aufgabe.'), ...t.intro]
+          ? [const SpeechLine(retryLine), ...t.intro]
           : t.intro;
       _say(t.intro.first.text, intro, SaurioMood.wave);
     }
@@ -198,6 +209,7 @@ class _RoundScreenState extends State<RoundScreen> {
                     mood: _mood,
                     bubble: _bubble,
                     onExit: _confirmExit,
+                    onRepeat: _repeat,
                   ),
           ),
         ),
@@ -213,8 +225,10 @@ class _TaskView extends StatelessWidget {
     required this.mood,
     required this.bubble,
     required this.onExit,
+    required this.onRepeat,
   });
 
+  final VoidCallback onRepeat;
   final RoundController controller;
   final Color color;
   final SaurioMood mood;
@@ -277,23 +291,39 @@ class _TaskView extends StatelessWidget {
           child: Text(bubble,
               style: const TextStyle(fontSize: 18), textAlign: TextAlign.center),
         );
+    Widget repeatButton() => Padding(
+          padding: const EdgeInsets.only(top: 8),
+          child: FilledButton.tonalIcon(
+            style: FilledButton.styleFrom(minimumSize: const Size(64, 56)),
+            onPressed: onRepeat,
+            icon: const Icon(Icons.volume_up_rounded, size: 32),
+            label: const Text('Nochmal hören', style: TextStyle(fontSize: 18)),
+          ),
+        );
     Widget saurioPanel(bool wide) => wide
         ? SingleChildScrollView(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Saurio(mood: mood, size: 150),
+                GestureDetector(onTap: onRepeat, child: Saurio(mood: mood, size: 150)),
                 if (bubble.isNotEmpty)
                   Padding(padding: const EdgeInsets.only(top: 8), child: bubbleBox()),
+                repeatButton(),
               ],
             ),
           )
         : Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Saurio(mood: mood, size: 100),
+              GestureDetector(onTap: onRepeat, child: Saurio(mood: mood, size: 100)),
               const SizedBox(width: 8),
               if (bubble.isNotEmpty) Flexible(child: bubbleBox()),
+              IconButton.filledTonal(
+                iconSize: 36,
+                onPressed: onRepeat,
+                icon: const Icon(Icons.volume_up_rounded),
+                tooltip: 'Nochmal hören',
+              ),
             ],
           );
 
@@ -461,19 +491,24 @@ class _ResultViewState extends State<_ResultView> {
   void initState() {
     super.initState();
     _say = _title();
-    unawaited(widget.services.speech.speak([SpeechLine(_say)]));
+    final speech = widget.services.speech;
+    if (widget.controller.session.status == RoundStatus.succeeded) {
+      unawaited(speech.playEffect(successJingleAsset).then((_) => speech.speak([SpeechLine(_say)])));
+    } else {
+      unawaited(speech.speak([SpeechLine(_say)]));
+    }
   }
 
   String _title() {
     switch (widget.controller.session.status) {
       case RoundStatus.succeeded:
         return widget.controller.rewardUnlocked
-            ? 'Geschafft! Du hast ein Video freigeschaltet!'
-            : 'Geschafft! Die Runde ist fertig!';
+            ? roundEndLines[0]
+            : roundEndLines[1];
       case RoundStatus.completedWithFailures:
-        return 'Gut durchgehalten! Beim nächsten Mal klappt es noch besser.';
+        return roundEndLines[2];
       case RoundStatus.aborted:
-        return 'Das war heute ganz schön knifflig. Macht nichts! Wir suchen uns etwas Neues aus.';
+        return roundEndLines[3];
       case RoundStatus.running:
         return '';
     }
