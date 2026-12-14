@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../app/services.dart';
 import '../../data/database.dart';
+import '../../video/local_video_store.dart';
 import '../../video/youtube_link.dart';
 
 class VideosTab extends StatefulWidget {
@@ -79,6 +80,19 @@ class _VideosTabState extends State<VideosTab> {
     );
   }
 
+  Future<void> _addLocal() async {
+    try {
+      final picked = await LocalVideoStore.pickAndImport();
+      if (picked == null) return;
+      await s.repo.addVideo(title: picked.title, source: 'local', reference: picked.path);
+      await _reload();
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Die Videodatei konnte nicht hinzugefügt werden.')));
+    }
+  }
+
   Future<void> _confirmDelete(Video v) async {
     final ok = await showDialog<bool>(
       context: context,
@@ -91,6 +105,7 @@ class _VideosTabState extends State<VideosTab> {
       ),
     );
     if (ok == true) {
+      if (v.source == 'local') await LocalVideoStore.delete(v.reference);
       await s.repo.deleteVideo(v.id);
       await _reload();
     }
@@ -101,10 +116,19 @@ class _VideosTabState extends State<VideosTab> {
     final videos = _videos;
     if (videos == null) return const Center(child: CircularProgressIndicator());
     return Scaffold(
-      floatingActionButton: FloatingActionButton.extended(
-        onPressed: _addYoutube,
-        icon: const Icon(Icons.add),
-        label: const Text('YouTube-Link'),
+      floatingActionButton: PopupMenuButton<String>(
+        onSelected: (v) => v == 'youtube' ? _addYoutube() : _addLocal(),
+        itemBuilder: (_) => const [
+          PopupMenuItem(value: 'youtube', child: Text('YouTube-Link')),
+          PopupMenuItem(value: 'local', child: Text('Videodatei vom Gerät')),
+        ],
+        child: const IgnorePointer(
+          child: FloatingActionButton.extended(
+            onPressed: null,
+            icon: Icon(Icons.add),
+            label: Text('Video hinzufügen'),
+          ),
+        ),
       ),
       body: videos.isEmpty
           ? const Center(
