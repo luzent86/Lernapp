@@ -147,7 +147,15 @@ class _SettingsTabState extends State<SettingsTab> {
           trailing: IconButton(
             icon: const Icon(Icons.volume_up_rounded),
             tooltip: 'Probe hören',
-            onPressed: () => s.speech.speak(const [SpeechLine(settingsTestLine)]),
+            onPressed: () async {
+              final messenger = ScaffoldMessenger.of(context);
+              await s.speech.speak(const [SpeechLine(settingsTestLine)]);
+              final err = s.speech.lastError;
+              if (err != null) {
+                messenger.showSnackBar(SnackBar(
+                    content: Text('Aufnahme nicht abspielbar, Gerätestimme genutzt: $err')));
+              }
+            },
           ),
         ),
         const Divider(height: 32),
