@@ -1,5 +1,5 @@
 import 'package:drift/native.dart';
-import 'package:material_ui/material_ui.dart' show Size, Text;
+import 'package:material_ui/material_ui.dart' show FilledButton, Size, Text;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lerni/app/services.dart';
 import 'package:lerni/audio/speech_service.dart';
@@ -48,6 +48,11 @@ void main() {
   });
 }
 
+/// Ziffernknopf (nicht die Anzeige der Eingabe, die denselben Text zeigen kann).
+Finder _key(String d) => find
+    .ancestor(of: find.text(d), matching: find.byType(FilledButton))
+    .first;
+
 void parentGateTest() {
   testWidgets('Elternzugang: lange drücken, Rechenaufgabe, PIN anlegen', (tester) async {
     late AppServices services;
@@ -72,14 +77,14 @@ void parentGateTest() {
     final m = RegExp(r'(\d+) \+ (\d+)').firstMatch(question)!;
     final sum = int.parse(m.group(1)!) + int.parse(m.group(2)!);
     for (final d in sum.toString().split('')) {
-      await tester.tap(find.text(d).first);
+      await tester.tap(_key(d));
       await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
       await tester.pump(const Duration(milliseconds: 100));
     }
     expect(find.textContaining('PIN festlegen'), findsOneWidget);
     for (var round = 0; round < 2; round++) {
       for (final d in ['1', '2', '3', '4']) {
-        await tester.tap(find.text(d).first);
+        await tester.tap(_key(d));
         await tester.pump(const Duration(milliseconds: 50));
       }
       await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 100)));
