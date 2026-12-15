@@ -103,7 +103,7 @@ class RecordedSpeech implements SpeechService {
       final done = p.onPlayerStateChanged.firstWhere(
           (st) => st == PlayerState.completed || st == PlayerState.stopped);
       await p.play(AssetSource(asset.substring('assets/'.length)));
-      await done.timeout(maxWait, onTimeout: () {});
+      await done.timeout(maxWait, onTimeout: () => PlayerState.stopped);
     } finally {
       if (identical(_player, p)) _player = AudioPlayer();
       unawaited(p.dispose());
