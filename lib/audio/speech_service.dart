@@ -86,9 +86,11 @@ class RecordedSpeech implements SpeechService {
   @override
   Future<void> playEffect(String asset) async {
     if (!enabled) return;
+    final gen = ++_generation;
     try {
+      await _fallback.stop();
       await _player.stop();
-      await _playAsset(asset, const Duration(seconds: 10), _generation);
+      await _playAsset(asset, const Duration(seconds: 10), gen);
     } catch (_) {}
   }
 
@@ -100,10 +102,9 @@ class RecordedSpeech implements SpeechService {
     try {
       await p.setReleaseMode(ReleaseMode.stop);
       await p.setVolume(_volume);
-      final done = p.onPlayerStateChanged.firstWhere(
-          (st) => st == PlayerState.completed || st == PlayerState.stopped);
+      final done = p.onPlayerComplete.first;
       await p.play(AssetSource(asset.substring('assets/'.length)));
-      await done.timeout(maxWait, onTimeout: () => PlayerState.stopped);
+      await done.timeout(maxWait, onTimeout: () {});
     } finally {
       if (identical(_player, p)) _player = AudioPlayer();
       unawaited(p.dispose());

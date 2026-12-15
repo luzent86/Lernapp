@@ -35,6 +35,11 @@
     "text": "Suche erst die Farbe orange, dann die Form Kreis."
   },
   {
+    "key": "0408d683eb6dc7b7",
+    "lang": "de",
+    "text": "Das passt nicht dazu, weil es kein Fahrzeug ist. Es ist ein Kleidungsstück. Die anderen drei sind Fahrzeuge."
+  },
+  {
     "key": "043e8d6ff5cd0687",
     "lang": "en",
     "text": "bird"
@@ -220,11 +225,6 @@
     "text": "Welche Gruppe hat 2 Fische?"
   },
   {
-    "key": "0ec39992f9df0448",
-    "lang": "de",
-    "text": "Dieses Bild gehört nicht zu den Kleidung."
-  },
-  {
     "key": "0ec4a07ef9db98e9",
     "lang": "de",
     "text": "Womit fängt das Wort Kuh an? Tippe auf den Anfangsbuchstaben."
@@ -258,11 +258,6 @@
     "key": "1098e8e242312f52",
     "lang": "de",
     "text": "Auf Englisch heißt die Katze "
-  },
-  {
-    "key": "11147eee3ce65e77",
-    "lang": "de",
-    "text": "Dieses Bild gehört nicht zu den Fahrzeuge."
   },
   {
     "key": "1191d2734eda3530",
@@ -1945,11 +1940,6 @@
     "text": "Suche ein rotes Dreieck."
   },
   {
-    "key": "7d7b327af05c5b36",
-    "lang": "de",
-    "text": "Dieses Bild gehört nicht zu den Tiere."
-  },
-  {
     "key": "7e0d5b67408cb0d8",
     "lang": "de",
     "text": "Suche ein rotes Quadrat."
@@ -3575,6 +3565,11 @@
     "text": "Eine Gruppe hat 5, die andere 8 Bälle."
   },
   {
+    "key": "de07b4173966ac20",
+    "lang": "de",
+    "text": "Das passt nicht dazu, weil es keine Frucht ist. Es ist ein Fahrzeug. Die anderen drei sind Früchte."
+  },
+  {
     "key": "df1d5c972d5bed26",
     "lang": "en",
     "text": "cat"
@@ -3700,11 +3695,6 @@
     "text": "Das sind 5 Herzen. Wir zählen zusammen bis 5."
   },
   {
-    "key": "e7e5e70ba196f480",
-    "lang": "de",
-    "text": "Dieses Bild gehört nicht zu den Früchte."
-  },
-  {
     "key": "e881d0c1caa97d87",
     "lang": "de",
     "text": "Das ist einen Stern."
@@ -3718,6 +3708,11 @@
     "key": "e8b559c3019a99a8",
     "lang": "de",
     "text": "Auf Englisch heißt die Sonne "
+  },
+  {
+    "key": "e8c87e4c53f5d551",
+    "lang": "de",
+    "text": "Das passt nicht dazu, weil es kein Kleidungsstück ist. Es ist ein Tier. Die anderen drei sind Kleidungsstücke."
   },
   {
     "key": "e91f9c30d54f21ab",
@@ -3818,6 +3813,11 @@
     "key": "f11df0c7def3aa5d",
     "lang": "de",
     "text": "Suche erst die Farbe blau, dann die Form Herz."
+  },
+  {
+    "key": "f16910d2db2df33c",
+    "lang": "de",
+    "text": "Das passt nicht dazu, weil es kein Tier ist. Es ist eine Frucht. Die anderen drei sind Tiere."
   },
   {
     "key": "f2518808397716d6",

@@ -341,6 +341,25 @@ String _colorThing(int i) => const [
       'eine Pflaume', 'ein Schweinchen', 'ein Baumstamm'
     ][i];
 
+const _catNo = {
+  'Tiere': 'kein Tier',
+  'Früchte': 'keine Frucht',
+  'Fahrzeuge': 'kein Fahrzeug',
+  'Kleidung': 'kein Kleidungsstück',
+};
+const _catOne = {
+  'Tiere': 'ein Tier',
+  'Früchte': 'eine Frucht',
+  'Fahrzeuge': 'ein Fahrzeug',
+  'Kleidung': 'ein Kleidungsstück',
+};
+const _catMany = {
+  'Tiere': 'Tiere',
+  'Früchte': 'Früchte',
+  'Fahrzeuge': 'Fahrzeuge',
+  'Kleidung': 'Kleidungsstücke',
+};
+
 List<ChoiceTask> denkenTasks() {
   final out = <ChoiceTask>[];
   const objs = ['🍎', '🍌', '⭐', '🌸', '🐟', '❤️', '⚽', '🚗'];
@@ -384,7 +403,9 @@ List<ChoiceTask> denkenTasks() {
         options: opts, correct: at,
         hint: 'Drei Bilder gehören zusammen. Eines nicht.',
         tip: 'Überlege, was die drei gemeinsam haben.',
-        explain: 'Dieses Bild gehört nicht zu den ${catNames[ci]}.',
+        explain: 'Das passt nicht dazu, weil es ${_catNo[catNames[ci]]} ist. '
+            'Es ist ${_catOne[catNames[(ci + 1) % catNames.length]]}. '
+            'Die anderen drei sind ${_catMany[catNames[ci]]}.',
       ));
     }
   }

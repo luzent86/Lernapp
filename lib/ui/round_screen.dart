@@ -115,8 +115,16 @@ class _RoundScreenState extends State<RoundScreen> {
         case TaskFeedback.correct:
         case TaskFeedback.practiceCorrect:
           final line = _praise[_praiseIndex++ % _praise.length];
-          _say(line, [SpeechLine(line)], SaurioMood.cheer);
-          _timer = Timer(const Duration(milliseconds: 2200), c.advance);
+          // In der Denk-Welt erklärt Saurio auch nach richtigen Antworten, warum.
+          final why = c.current.meta.worldId == 'denken' &&
+              c.current.meta.taskType != 'muster';
+          if (why) {
+            final ex = c.current.explanation;
+            _say('$line ${ex.first.text}', [SpeechLine(line), ...ex], SaurioMood.cheer);
+          } else {
+            _say(line, [SpeechLine(line)], SaurioMood.cheer);
+          }
+          _timer = Timer(Duration(milliseconds: why ? 7000 : 2200), c.advance);
         case TaskFeedback.hint:
         case TaskFeedback.practiceHint:
           _say(c.current.hint.first.text,
