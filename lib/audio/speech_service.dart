@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:audioplayers/audioplayers.dart';
@@ -36,7 +37,7 @@ class RecordedSpeech implements SpeechService {
   RecordedSpeech({SpeechService? fallback}) : _fallback = fallback ?? DeviceSpeech();
 
   final SpeechService _fallback;
-  final AudioPlayer _player = AudioPlayer();
+  AudioPlayer _player = AudioPlayer();
   final Map<String, bool> _exists = {};
   int _generation = 0;
   double _volume = 1.0;
@@ -56,9 +57,10 @@ class RecordedSpeech implements SpeechService {
 
   Future<bool> _has(SpeechLine l) async {
     final asset = audioAsset(l);
+    // Leere oder abgeschnittene Dateien zählen als fehlend (dann spricht das Gerät).
     return _exists[asset] ??= await rootBundle
         .load(asset)
-        .then((_) => true, onError: (_) => false);
+        .then((d) => d.lengthInBytes > 500, onError: (_) => false);
   }
 
   @override
@@ -71,10 +73,7 @@ class RecordedSpeech implements SpeechService {
       for (final l in lines) {
         if (gen != _generation) return;
         if (await _has(l)) {
-          await _player.setVolume(_volume);
-          final done = _player.onPlayerComplete.first;
-          await _player.play(AssetSource(audioAsset(l).substring('assets/'.length)));
-          await done.timeout(const Duration(seconds: 30), onTimeout: () {});
+          await _playAsset(audioAsset(l), const Duration(seconds: 15), gen);
         } else {
           await _fallback.speak([l]);
         }
@@ -89,11 +88,26 @@ class RecordedSpeech implements SpeechService {
     if (!enabled) return;
     try {
       await _player.stop();
-      await _player.setVolume(_volume);
-      final done = _player.onPlayerComplete.first;
-      await _player.play(AssetSource(asset.substring('assets/'.length)));
-      await done.timeout(const Duration(seconds: 10), onTimeout: () {});
+      await _playAsset(asset, const Duration(seconds: 10), _generation);
     } catch (_) {}
+  }
+
+  /// Spielt eine Datei mit einem frischen Player, damit ein hängender
+  /// Vorgänger (z. B. bei einer kurzen Datei) nichts blockiert.
+  Future<void> _playAsset(String asset, Duration maxWait, int gen) async {
+    final p = AudioPlayer();
+    _player = p;
+    try {
+      await p.setReleaseMode(ReleaseMode.stop);
+      await p.setVolume(_volume);
+      final done = p.onPlayerStateChanged.firstWhere(
+          (st) => st == PlayerState.completed || st == PlayerState.stopped);
+      await p.play(AssetSource(asset.substring('assets/'.length)));
+      await done.timeout(maxWait, onTimeout: () {});
+    } finally {
+      if (identical(_player, p)) _player = AudioPlayer();
+      unawaited(p.dispose());
+    }
   }
 
   @override

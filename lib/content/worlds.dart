@@ -173,11 +173,11 @@ List<ChoiceTask> deutschTasks() {
     out.add(_task(
       world: 'deutsch', type: 'anlaut', skill: 'anlaute',
       difficulty: d + 1 > 5 ? 5 : d + 1, key: w.de,
-      intro: [_de('Womit fängt ${w.de} an? Tippe auf den Anfangsbuchstaben.')],
+      intro: [_de('Womit fängt das Wort ${w.de} an? Tippe auf den Anfangsbuchstaben.')],
       stimulus: EmojiVisual(w.emoji), options: lOpts, correct: lc,
       hint: 'Sprich das Wort langsam und höre auf den ersten Laut.',
-      tip: '${w.de} fängt an mit ${w.letter}.',
-      explain: '${w.de} beginnt mit dem Buchstaben ${w.letter}.',
+      tip: 'Das Wort ${w.de} fängt an mit ${w.letter}.',
+      explain: 'Das Wort ${w.de} beginnt mit dem Buchstaben ${w.letter}.',
     ));
     // Wort zu Bild.
     final (pOpts, pc) = _options(EmojiVisual(w.emoji),
@@ -185,11 +185,11 @@ List<ChoiceTask> deutschTasks() {
     out.add(_task(
       world: 'deutsch', type: 'wort_bild', skill: 'woerter_bilder',
       difficulty: d, key: w.de,
-      intro: [_de('Wo ist ${w.de}? Tippe auf das richtige Bild.')],
+      intro: [_de('Wo ist ${w.withArt}? Tippe auf das richtige Bild.')],
       options: pOpts, correct: pc,
-      hint: 'Höre noch einmal genau hin: ${w.de}.',
+      hint: 'Höre noch einmal genau hin: ${w.withArt}.',
       tip: 'Schau dir jedes Bild in Ruhe an.',
-      explain: 'Das hier ist ${w.de}.',
+      explain: 'Das hier ist ${w.withArt}.',
     ));
   }
   return out;
@@ -209,7 +209,7 @@ List<ChoiceTask> englischTasks() {
       options: opts, correct: c,
       hint: 'Höre das Wort noch einmal.',
       tip: 'Schau dir die Bilder an. Welches passt?',
-      explain: 'Auf Englisch heißt ${w.de} ',
+      explain: 'Auf Englisch heißt ${w.withArt} ',
       explainExtra: [SpeechLine(w.en, lang: 'en')],
     ));
   }
