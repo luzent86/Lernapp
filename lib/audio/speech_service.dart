@@ -21,6 +21,9 @@ abstract class SpeechService {
   set volume(double v);
   bool get enabled;
   set enabled(bool v);
+
+  /// Letzter Abspielfehler, null wenn alles geklappt hat.
+  String? get lastError;
 }
 
 /// Dateiname der Aufnahme zu einem Satz. Muss mit tool/generate_audio.py
@@ -33,6 +36,8 @@ const successJingleAsset = 'assets/audio/success.mp3';
 String audioAsset(SpeechLine l) => 'assets/audio/${audioKey(l)}.mp3';
 
 /// Spielt vorab erzeugte Aufnahmen ab, mit Gerätestimme als Ersatz.
+/// Jeder Schritt ist einzeln abgesichert: Scheitert die Aufnahme, spricht
+/// die Gerätestimme, und der Fehler steht in [lastError].
 class RecordedSpeech implements SpeechService {
   RecordedSpeech({SpeechService? fallback}) : _fallback = fallback ?? DeviceSpeech();
 
@@ -41,6 +46,10 @@ class RecordedSpeech implements SpeechService {
   final Map<String, bool> _exists = {};
   int _generation = 0;
   double _volume = 1.0;
+
+  /// Letzter Fehler beim Abspielen (für die Probe im Elternbereich).
+  @override
+  String? lastError;
 
   @override
   double get volume => _volume;
@@ -63,23 +72,54 @@ class RecordedSpeech implements SpeechService {
         .then((d) => d.lengthInBytes > 500, onError: (_) => false);
   }
 
+  Future<void> _stopPlayer() async {
+    try {
+      await _player.stop();
+    } catch (_) {}
+  }
+
+  /// Spielt eine Datei bis zum Ende. Gibt false zurück, wenn das scheitert.
+  Future<bool> _tryPlay(String asset, Duration maxWait) async {
+    try {
+      await _player.setVolume(_volume);
+      final done = _player.onPlayerComplete.first;
+      await _player.play(AssetSource(asset.substring('assets/'.length)));
+      await done.timeout(maxWait, onTimeout: () {});
+      return true;
+    } catch (e) {
+      lastError = '$asset: $e';
+      // Neuen Player anlegen, falls der alte in einem schlechten Zustand ist.
+      try {
+        unawaited(_player.dispose());
+      } catch (_) {}
+      _player = AudioPlayer();
+      return false;
+    }
+  }
+
   @override
   Future<void> speak(List<SpeechLine> lines) async {
     if (!enabled) return;
     final gen = ++_generation;
-    try {
-      await _player.stop();
-      await _fallback.stop();
-      for (final l in lines) {
-        if (gen != _generation) return;
+    lastError = null;
+    await _stopPlayer();
+    await _fallback.stop();
+    for (final l in lines) {
+      if (gen != _generation) return;
+      var played = false;
+      try {
         if (await _has(l)) {
-          await _playAsset(audioAsset(l), const Duration(seconds: 15), gen);
-        } else {
-          await _fallback.speak([l]);
+          played = await _tryPlay(audioAsset(l), const Duration(seconds: 15));
         }
+      } catch (e) {
+        lastError = '$e';
       }
-    } catch (_) {
-      // Fehlende Sprachausgabe darf die App nicht stören.
+      if (gen != _generation) return;
+      if (!played) {
+        try {
+          await _fallback.speak([l]);
+        } catch (_) {}
+      }
     }
   }
 
@@ -87,41 +127,27 @@ class RecordedSpeech implements SpeechService {
   Future<void> playEffect(String asset) async {
     if (!enabled) return;
     final gen = ++_generation;
-    try {
-      await _fallback.stop();
-      await _player.stop();
-      await _playAsset(asset, const Duration(seconds: 10), gen);
-    } catch (_) {}
-  }
-
-  /// Spielt eine Datei mit einem frischen Player, damit ein hängender
-  /// Vorgänger (z. B. bei einer kurzen Datei) nichts blockiert.
-  Future<void> _playAsset(String asset, Duration maxWait, int gen) async {
-    final p = AudioPlayer();
-    _player = p;
-    try {
-      await p.setReleaseMode(ReleaseMode.stop);
-      await p.setVolume(_volume);
-      final done = p.onPlayerComplete.first;
-      await p.play(AssetSource(asset.substring('assets/'.length)));
-      await done.timeout(maxWait, onTimeout: () {});
-    } finally {
-      if (identical(_player, p)) _player = AudioPlayer();
-      unawaited(p.dispose());
-    }
+    lastError = null;
+    await _stopPlayer();
+    await _fallback.stop();
+    if (gen != _generation) return;
+    await _tryPlay(asset, const Duration(seconds: 10));
   }
 
   @override
   Future<void> stop() async {
     _generation++;
+    await _stopPlayer();
     try {
-      await _player.stop();
+      await _fallback.stop();
     } catch (_) {}
-    await _fallback.stop();
   }
 }
 
 class DeviceSpeech implements SpeechService {
+  @override
+  String? lastError;
+
   final FlutterTts _tts = FlutterTts();
   bool _ready = false;
   int _generation = 0;
@@ -174,6 +200,9 @@ class DeviceSpeech implements SpeechService {
 
 /// Stumme Variante für Tests.
 class SilentSpeech implements SpeechService {
+  @override
+  String? lastError;
+
   final List<List<SpeechLine>> spoken = [];
 
   @override
