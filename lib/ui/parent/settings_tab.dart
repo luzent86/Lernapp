@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../audio/ui_lines.dart';
 import '../../app/services.dart';
 import '../../content/task.dart' show SpeechLine;
 import '../../content/worlds.dart';
@@ -146,7 +147,7 @@ class _SettingsTabState extends State<SettingsTab> {
           trailing: IconButton(
             icon: const Icon(Icons.volume_up_rounded),
             tooltip: 'Probe hören',
-            onPressed: () => s.speech.speak(const [SpeechLine('Hallo, ich bin Saurio!')]),
+            onPressed: () => s.speech.speak(const [SpeechLine(settingsTestLine)]),
           ),
         ),
         const Divider(height: 32),

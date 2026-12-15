@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../audio/ui_lines.dart';
 import '../app/services.dart';
 import '../content/task.dart';
 import '../content/worlds.dart';
@@ -54,7 +55,7 @@ class _HomeScreenState extends State<HomeScreen> {
     if (!_greeted) {
       _greeted = true;
       unawaited(s.speech
-          .speak(const [SpeechLine('Hallo! Ich bin Saurio. Was möchtest du heute lernen?')]));
+          .speak(const [SpeechLine(welcomeLine)]));
     }
   }
 
