@@ -1,5 +1,10 @@
 [
   {
+    "key": "00c4c50a0e4daed7",
+    "lang": "de",
+    "text": "Das hier ist der Löwe."
+  },
+  {
     "key": "00d2ea6300ee20e1",
     "lang": "de",
     "text": "Suche erst die Farbe lila, dann die Form Rechteck."
@@ -20,9 +25,9 @@
     "text": "Das ist eine rote Raute."
   },
   {
-    "key": "030443778f07cfc6",
+    "key": "039ec1c3a39dedfe",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Kuh."
+    "text": "Das hier ist der Stern."
   },
   {
     "key": "03f645edc7786088",
@@ -30,19 +35,14 @@
     "text": "Suche erst die Farbe orange, dann die Form Kreis."
   },
   {
+    "key": "0408d683eb6dc7b7",
+    "lang": "de",
+    "text": "Das passt nicht dazu, weil es kein Fahrzeug ist. Es ist ein Kleidungsstück. Die anderen drei sind Fahrzeuge."
+  },
+  {
     "key": "043e8d6ff5cd0687",
     "lang": "en",
     "text": "bird"
-  },
-  {
-    "key": "04565aa41021a62c",
-    "lang": "de",
-    "text": "Sonne fängt an mit S."
-  },
-  {
-    "key": "046d7e475310f302",
-    "lang": "de",
-    "text": "Auf Englisch heißt Pferd "
   },
   {
     "key": "04ed2054745f7f4f",
@@ -65,11 +65,6 @@
     "text": "Zähle alle Blumen zusammen."
   },
   {
-    "key": "063453087b1198d1",
-    "lang": "de",
-    "text": "Auf Englisch heißt Erdbeere "
-  },
-  {
     "key": "063a40ba945ae0f8",
     "lang": "de",
     "text": "Suche erst die Farbe orange, dann die Form Stern."
@@ -80,14 +75,29 @@
     "text": "4 und 4 sind zusammen 8."
   },
   {
+    "key": "063eeedd687a10d6",
+    "lang": "de",
+    "text": "Womit fängt das Wort Baum an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
     "key": "0654d825d6ec6ed7",
     "lang": "de",
     "text": "Schau dir beide Bilder gut an. Danach suchst du das erste Bild."
   },
   {
+    "key": "06bbb6a1d6defc51",
+    "lang": "de",
+    "text": "Womit fängt das Wort Rakete an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
     "key": "06c7ff7a844e1f80",
     "lang": "de",
     "text": "Das ist ein lila Rechteck."
+  },
+  {
+    "key": "06dedf5665143472",
+    "lang": "de",
+    "text": "Wo ist der Ball? Tippe auf das richtige Bild."
   },
   {
     "key": "06ec80b1ab722994",
@@ -115,9 +125,9 @@
     "text": "Das sind 6 Bälle. Wir zählen zusammen bis 6."
   },
   {
-    "key": "09303ff61a2ec0c3",
+    "key": "08f3069134f08473",
     "lang": "de",
-    "text": "Wo ist Ente? Tippe auf das richtige Bild."
+    "text": "Auf Englisch heißt die Kuh "
   },
   {
     "key": "095c9d52705a1692",
@@ -135,16 +145,6 @@
     "text": "Das sind 4 Herzen. Wir zählen zusammen bis 4."
   },
   {
-    "key": "09b9723589850a3b",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Katze."
-  },
-  {
-    "key": "0a1d187766f5e308",
-    "lang": "de",
-    "text": "Igel beginnt mit dem Buchstaben I."
-  },
-  {
     "key": "0aa75d6f5d4b317a",
     "lang": "de",
     "text": "Das ist die Farbe orange, wie eine Orange."
@@ -155,9 +155,19 @@
     "text": "Eine Gruppe hat 3, die andere 5 Sterne."
   },
   {
-    "key": "0b9d4664b7e4ce11",
+    "key": "0b6beb9d47221278",
     "lang": "de",
-    "text": "Blume beginnt mit dem Buchstaben B."
+    "text": "Womit fängt das Wort Fisch an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
+    "key": "0b872d8c1aeff031",
+    "lang": "de",
+    "text": "Auf Englisch heißt die Blume "
+  },
+  {
+    "key": "0bc7276b8c1164a1",
+    "lang": "de",
+    "text": "Das Wort Orange beginnt mit dem Buchstaben O."
   },
   {
     "key": "0c903adce95286c3",
@@ -165,9 +175,9 @@
     "text": "Eine Gruppe hat 4, die andere 7 Herzen."
   },
   {
-    "key": "0cab5614cd5eaaaa",
+    "key": "0cbd7c076b8acd83",
     "lang": "de",
-    "text": "Wo ist Igel? Tippe auf das richtige Bild."
+    "text": "Wo ist der Hund? Tippe auf das richtige Bild."
   },
   {
     "key": "0cc123dfc21c6d53",
@@ -195,6 +205,11 @@
     "text": "Das ist ein blaues Herz."
   },
   {
+    "key": "0d686b6e18a6caa7",
+    "lang": "de",
+    "text": "Das Wort Katze fängt an mit K."
+  },
+  {
     "key": "0d899fea3e4cd45e",
     "lang": "de",
     "text": "Das ist ein blaues Dreieck."
@@ -210,19 +225,14 @@
     "text": "Welche Gruppe hat 2 Fische?"
   },
   {
-    "key": "0ec39992f9df0448",
+    "key": "0ec4a07ef9db98e9",
     "lang": "de",
-    "text": "Dieses Bild gehört nicht zu den Kleidung."
+    "text": "Womit fängt das Wort Kuh an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "0ecac3db1086ee2c",
     "lang": "de",
     "text": "Das ist ein gelbes Rechteck."
-  },
-  {
-    "key": "0ed785c15ea36cfe",
-    "lang": "de",
-    "text": "Womit fängt Katze an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "0f58c9e308398419",
@@ -235,11 +245,6 @@
     "text": "Zähle in Gedanken die drei Bilder durch."
   },
   {
-    "key": "0fe3301d33ca2c68",
-    "lang": "de",
-    "text": "Womit fängt Eis an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
     "key": "1066907e37e94e2a",
     "lang": "de",
     "text": "3 ist mehr als 1. Die Gruppe mit 3 hat mehr."
@@ -250,19 +255,9 @@
     "text": "1 und 5 sind zusammen 6."
   },
   {
-    "key": "109b66dd99c1bcb7",
+    "key": "1098e8e242312f52",
     "lang": "de",
-    "text": "Das hier ist Orange."
-  },
-  {
-    "key": "110bdc01fc092527",
-    "lang": "de",
-    "text": "Auf Englisch heißt Baum "
-  },
-  {
-    "key": "11147eee3ce65e77",
-    "lang": "de",
-    "text": "Dieses Bild gehört nicht zu den Fahrzeuge."
+    "text": "Auf Englisch heißt die Katze "
   },
   {
     "key": "1191d2734eda3530",
@@ -275,14 +270,9 @@
     "text": "Suche erst die Farbe lila, dann die Form Kreis."
   },
   {
-    "key": "129f0b45f2628fe5",
+    "key": "12b2f644d55b5ca3",
     "lang": "de",
-    "text": "Stern fängt an mit S."
-  },
-  {
-    "key": "137a242909f365d9",
-    "lang": "de",
-    "text": "Stern beginnt mit dem Buchstaben S."
+    "text": "Womit fängt das Wort Igel an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "13934c15acd480e0",
@@ -300,9 +290,9 @@
     "text": "Suche eine lila Raute."
   },
   {
-    "key": "13f79f34b215b95b",
+    "key": "13ab2002ed197e0e",
     "lang": "de",
-    "text": "Kuh fängt an mit K."
+    "text": "Höre noch einmal genau hin: die Rakete."
   },
   {
     "key": "13fe4c5ba7721ac1",
@@ -325,11 +315,6 @@
     "text": "Suche ein oranges Quadrat."
   },
   {
-    "key": "14590a439c9ee517",
-    "lang": "de",
-    "text": "Wo ist Hund? Tippe auf das richtige Bild."
-  },
-  {
     "key": "14ce89b8b710919f",
     "lang": "de",
     "text": "Das ist ein grünes Quadrat."
@@ -340,24 +325,9 @@
     "text": "Suche ein braunes Quadrat."
   },
   {
-    "key": "158fdb61d807378e",
+    "key": "1603257638edec40",
     "lang": "de",
-    "text": "Womit fängt Nase an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
-    "key": "16638073c1fc6ce3",
-    "lang": "de",
-    "text": "Auf Englisch heißt Trauben "
-  },
-  {
-    "key": "169abc89f6fe9ca1",
-    "lang": "de",
-    "text": "Haus beginnt mit dem Buchstaben H."
-  },
-  {
-    "key": "16c9984288a77280",
-    "lang": "de",
-    "text": "Womit fängt Igel an? Tippe auf den Anfangsbuchstaben."
+    "text": "Auf Englisch heißt der Mond "
   },
   {
     "key": "172570f4c4e5ac46",
@@ -365,9 +335,29 @@
     "text": "Das ist ein braunes Stern."
   },
   {
+    "key": "172ca56edc5d3b66",
+    "lang": "de",
+    "text": "Auf Englisch heißt der Ball "
+  },
+  {
+    "key": "178cce43c0e531dc",
+    "lang": "de",
+    "text": "Das hier ist der Dino."
+  },
+  {
     "key": "17a9126b9e8df642",
     "lang": "de",
     "text": "Höre das Wort noch einmal."
+  },
+  {
+    "key": "18082e7efb7f5905",
+    "lang": "de",
+    "text": "Das hier ist der Igel."
+  },
+  {
+    "key": "18707e117392a21d",
+    "lang": "de",
+    "text": "Wo ist die Ente? Tippe auf das richtige Bild."
   },
   {
     "key": "18ec79f6918cc7e6",
@@ -385,9 +375,9 @@
     "text": "4 ist mehr als 2. Die Gruppe mit 4 hat mehr."
   },
   {
-    "key": "192edbfe1e66db16",
+    "key": "1a042681a0d75842",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Elefant."
+    "text": "Womit fängt das Wort Giraffe an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "1a0da7df8d9b0421",
@@ -395,24 +385,24 @@
     "text": "Das ist ein gelbes Herz."
   },
   {
+    "key": "1ad843b168d25fbe",
+    "lang": "de",
+    "text": "Das Wort Eis beginnt mit dem Buchstaben E."
+  },
+  {
     "key": "1b9318be76368db2",
     "lang": "de",
     "text": "Erst 1, dann zählst du 2 weiter."
   },
   {
+    "key": "1ba7b76bf4aa2e00",
+    "lang": "de",
+    "text": "Wo ist das Haus? Tippe auf das richtige Bild."
+  },
+  {
     "key": "1c169964487ade59",
     "lang": "de",
     "text": "Die Form hat keine Ecken."
-  },
-  {
-    "key": "1dc81a42e1b80587",
-    "lang": "de",
-    "text": "Wo ist Giraffe? Tippe auf das richtige Bild."
-  },
-  {
-    "key": "1ded3b5e2ea69ab4",
-    "lang": "de",
-    "text": "Das hier ist Kuh."
   },
   {
     "key": "1df60e11eeac7033",
@@ -430,24 +420,14 @@
     "text": "Wie viele Blumen siehst du? Tippe auf die richtige Zahl."
   },
   {
-    "key": "1f0d98ed80a3ea17",
+    "key": "1f1f8902de8ecf15",
     "lang": "de",
-    "text": "Womit fängt Baum an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
-    "key": "1f464583c960ceb7",
-    "lang": "de",
-    "text": "Das hier ist Apfel."
+    "text": "Auf Englisch heißt die Orange "
   },
   {
     "key": "1fbd7711944d5160",
     "lang": "de",
     "text": "Schau dir jedes Bild in Ruhe an."
-  },
-  {
-    "key": "1fc095d9e9b066ba",
-    "lang": "de",
-    "text": "Auf Englisch heißt Ente "
   },
   {
     "key": "1ff44519f3f544cc",
@@ -480,24 +460,19 @@
     "text": "Eine Gruppe hat 4, die andere 6 Fische."
   },
   {
-    "key": "203d0eed137b267d",
-    "lang": "de",
-    "text": "Das hier ist Giraffe."
-  },
-  {
     "key": "2063547d54a8f0e3",
     "lang": "de",
     "text": "Das sind 5 Sterne. Wir zählen zusammen bis 5."
   },
   {
+    "key": "206c1ed94f37544c",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: die Orange."
+  },
+  {
     "key": "20c02758051d61b3",
     "lang": "de",
     "text": "Suche ein Oval."
-  },
-  {
-    "key": "2119c7687bd32c70",
-    "lang": "de",
-    "text": "Baum fängt an mit B."
   },
   {
     "key": "212557a5aff26b41",
@@ -510,9 +485,24 @@
     "text": "Beide Formen sind gleich: Raute."
   },
   {
+    "key": "21b34361b4a953bc",
+    "lang": "de",
+    "text": "Auf Englisch heißt die Trauben "
+  },
+  {
+    "key": "21d318e9efe5fa20",
+    "lang": "de",
+    "text": "Wo ist das Auto? Tippe auf das richtige Bild."
+  },
+  {
     "key": "21dc73ef17d2d869",
     "lang": "de",
     "text": "Das hier ist grün."
+  },
+  {
+    "key": "22a04d446c2ddcf8",
+    "lang": "de",
+    "text": "Das hier ist die Ente."
   },
   {
     "key": "236f9dd59615a95d",
@@ -540,24 +530,9 @@
     "text": "Eine Gruppe hat 3, die andere 7 Fische."
   },
   {
-    "key": "255ad2d841b37caa",
-    "lang": "de",
-    "text": "Das hier ist Haus."
-  },
-  {
     "key": "255ea615054bc551",
     "lang": "de",
     "text": "Das sind 3 Fische. Wir zählen zusammen bis 3."
-  },
-  {
-    "key": "25696fd32e95bee6",
-    "lang": "de",
-    "text": "Womit fängt Rakete an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
-    "key": "258b7e91faecd621",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Sonne."
   },
   {
     "key": "259b25e66b4091a2",
@@ -568,6 +543,11 @@
     "key": "260de9a89e5e8aa1",
     "lang": "de",
     "text": "Hallo, ich bin Saurio!"
+  },
+  {
+    "key": "261a16e9a4f1f20a",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: die Maus."
   },
   {
     "key": "2627299f205f9050",
@@ -585,9 +565,9 @@
     "text": "Eine Gruppe hat 5, die andere 7 Äpfel."
   },
   {
-    "key": "275241d457357d64",
+    "key": "2790d66be8f165fc",
     "lang": "de",
-    "text": "Auf Englisch heißt Banane "
+    "text": "Das Wort Baum fängt an mit B."
   },
   {
     "key": "27c0c417c940ce92",
@@ -620,31 +600,6 @@
     "text": "ball"
   },
   {
-    "key": "2878c6ab940ee10e",
-    "lang": "de",
-    "text": "Das hier ist Stern."
-  },
-  {
-    "key": "28acb94e67347cf9",
-    "lang": "de",
-    "text": "Katze fängt an mit K."
-  },
-  {
-    "key": "28ee9fc1760bb512",
-    "lang": "de",
-    "text": "Womit fängt Dino an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
-    "key": "291a34ca5376d60c",
-    "lang": "de",
-    "text": "Womit fängt Mond an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
-    "key": "29534a88e09fa185",
-    "lang": "de",
-    "text": "Wo ist Elefant? Tippe auf das richtige Bild."
-  },
-  {
     "key": "29c120cf6e5cae35",
     "lang": "de",
     "text": "5 ist mehr als 3. Die Gruppe mit 5 hat mehr."
@@ -665,9 +620,9 @@
     "text": "Hier sind 4 Sterne. Das passt zur Zahl 4."
   },
   {
-    "key": "2b98440563c6ac68",
+    "key": "2b5b70293c6bf160",
     "lang": "de",
-    "text": "Wo ist Vogel? Tippe auf das richtige Bild."
+    "text": "Das Wort Fisch beginnt mit dem Buchstaben F."
   },
   {
     "key": "2ba0edbd1fc8a627",
@@ -675,9 +630,19 @@
     "text": "Suche erst die Farbe braun, dann die Form Kreis."
   },
   {
+    "key": "2bb6aac4b5c6f2a8",
+    "lang": "de",
+    "text": "Wo ist der Tiger? Tippe auf das richtige Bild."
+  },
+  {
     "key": "2bfab50ca7f5b7a6",
     "lang": "en",
     "text": "cherry"
+  },
+  {
+    "key": "2bff18a19e8e1aa5",
+    "lang": "de",
+    "text": "Das hier ist der Apfel."
   },
   {
     "key": "2c063304f501bbde",
@@ -685,14 +650,14 @@
     "text": "Suche ein gelbes Oval."
   },
   {
+    "key": "2c12bbb996908e67",
+    "lang": "de",
+    "text": "Auf Englisch heißt die Milch "
+  },
+  {
     "key": "2c14de06cdef0f96",
     "lang": "en",
     "text": "nine"
-  },
-  {
-    "key": "2c374162717d6743",
-    "lang": "de",
-    "text": "Auf Englisch heißt Mond "
   },
   {
     "key": "2c47882fbb33d7fe",
@@ -720,24 +685,24 @@
     "text": "Mit dem Schlüssel öffnet man die Tür."
   },
   {
-    "key": "2ca68cd867922782",
-    "lang": "de",
-    "text": "Das hier ist Katze."
-  },
-  {
     "key": "2cc6085ecb161d5a",
     "lang": "de",
     "text": "Eine Gruppe hat 2, die andere 4 Äpfel."
   },
   {
+    "key": "2cfb4bcb1a7ca625",
+    "lang": "de",
+    "text": "Das Wort Rakete beginnt mit dem Buchstaben R."
+  },
+  {
+    "key": "2d46c189ef5701a5",
+    "lang": "de",
+    "text": "Das Wort Igel beginnt mit dem Buchstaben I."
+  },
+  {
     "key": "2d47edff38ee3c7f",
     "lang": "en",
     "text": "seven"
-  },
-  {
-    "key": "2daccbb4f9a27471",
-    "lang": "de",
-    "text": "Womit fängt Tiger an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "2e54d3a5a36ca599",
@@ -760,11 +725,6 @@
     "text": "Sprich das Wort langsam und höre auf den ersten Laut."
   },
   {
-    "key": "2eb32edc71791ec9",
-    "lang": "de",
-    "text": "Auf Englisch heißt Orange "
-  },
-  {
     "key": "2f4ac0a97eacb3e5",
     "lang": "de",
     "text": "Tippe auf die Farbe orange."
@@ -785,6 +745,11 @@
     "text": "pink"
   },
   {
+    "key": "2f9e20c2a8d46ea0",
+    "lang": "de",
+    "text": "Womit fängt das Wort Nase an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
     "key": "2fd92d948e31f376",
     "lang": "de",
     "text": "Suche erst die Farbe orange, dann die Form Dreieck."
@@ -798,11 +763,6 @@
     "key": "305683e4d59b25f5",
     "lang": "de",
     "text": "Das ist ein blaues Oval."
-  },
-  {
-    "key": "31599a74733ffcf7",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Mond."
   },
   {
     "key": "3172e5e4e9f9c50a",
@@ -820,9 +780,19 @@
     "text": "Erst 2, dann zählst du 4 weiter."
   },
   {
+    "key": "3203171902ef7e56",
+    "lang": "de",
+    "text": "Das Wort Orange fängt an mit O."
+  },
+  {
     "key": "320afdc3dbd78b27",
     "lang": "de",
     "text": "Erst 4, dann zählst du 2 weiter."
+  },
+  {
+    "key": "326e2ad44a9ddff6",
+    "lang": "de",
+    "text": "Wo ist der Löwe? Tippe auf das richtige Bild."
   },
   {
     "key": "32ad6bedc38cecc2",
@@ -830,9 +800,9 @@
     "text": "Suche erst die Farbe rosa, dann die Form Stern."
   },
   {
-    "key": "3328ccdf2e651d2e",
+    "key": "330cb5f9dec2afd9",
     "lang": "de",
-    "text": "Auto beginnt mit dem Buchstaben A."
+    "text": "Das hier ist der Fuchs."
   },
   {
     "key": "33ad2b356ef1e3d6",
@@ -840,9 +810,9 @@
     "text": "bread"
   },
   {
-    "key": "33f75be557cfbe58",
+    "key": "33bbbc2729627a39",
     "lang": "de",
-    "text": "Womit fängt Giraffe an? Tippe auf den Anfangsbuchstaben."
+    "text": "Auf Englisch heißt das Boot "
   },
   {
     "key": "3419934702d8e17a",
@@ -850,9 +820,9 @@
     "text": "Tippe auf die Farbe braun."
   },
   {
-    "key": "342c6a8409bea7dd",
+    "key": "3476a97b0743757a",
     "lang": "de",
-    "text": "Igel fängt an mit I."
+    "text": "Das Wort Stern fängt an mit S."
   },
   {
     "key": "34a2eeddd31e4f67",
@@ -860,14 +830,19 @@
     "text": "Das ist ein lila Quadrat."
   },
   {
+    "key": "34cf8ef4a8b6dcd4",
+    "lang": "de",
+    "text": "Das Wort Giraffe beginnt mit dem Buchstaben G."
+  },
+  {
     "key": "34d455367932f35c",
     "lang": "de",
     "text": "Das sind 1 Bälle. Wir zählen zusammen bis 1."
   },
   {
-    "key": "3533aa7883d56950",
+    "key": "34f32e7ee2f4e54e",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Haus."
+    "text": "Auf Englisch heißt das Brot "
   },
   {
     "key": "35626b7fe0d46a66",
@@ -875,19 +850,19 @@
     "text": "Das ist die Farbe lila, wie eine Pflaume."
   },
   {
-    "key": "359d8705cf6732c6",
+    "key": "3587bd61eb8f6d5d",
     "lang": "de",
-    "text": "Womit fängt Apfel an? Tippe auf den Anfangsbuchstaben."
+    "text": "Das hier ist die Maus."
   },
   {
-    "key": "35f0745991d29f94",
+    "key": "3677dcfe654eeadf",
     "lang": "de",
-    "text": "Eis beginnt mit dem Buchstaben E."
+    "text": "Womit fängt das Wort Vogel an? Tippe auf den Anfangsbuchstaben."
   },
   {
-    "key": "364d2bee546fb75b",
+    "key": "36f243bb603b6bb5",
     "lang": "de",
-    "text": "Auf Englisch heißt Schuh "
+    "text": "Wo ist die Rakete? Tippe auf das richtige Bild."
   },
   {
     "key": "3768dfb2f815d7a8",
@@ -895,19 +870,19 @@
     "text": "Das ist eine braune Raute."
   },
   {
-    "key": "3867e38cd89553f6",
+    "key": "37c089b00ca9c935",
     "lang": "de",
-    "text": "Womit fängt Hund an? Tippe auf den Anfangsbuchstaben."
+    "text": "Höre noch einmal genau hin: der Löwe."
+  },
+  {
+    "key": "3836d3b367818169",
+    "lang": "de",
+    "text": "Das hier ist der Tiger."
   },
   {
     "key": "389c2539d593f226",
     "lang": "de",
     "text": "Das sind 7 Sterne. Wir zählen zusammen bis 7."
-  },
-  {
-    "key": "38ca336a6732518b",
-    "lang": "de",
-    "text": "Das hier ist Ball."
   },
   {
     "key": "38e3752cef2b472f",
@@ -930,19 +905,14 @@
     "text": "Es ist die Farbe braun."
   },
   {
-    "key": "3aa1dd7850458ab5",
+    "key": "3aedaf7076facc6f",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Fuchs."
+    "text": "Das hier ist das Haus."
   },
   {
-    "key": "3b1e9dffd6e983c9",
+    "key": "3b1a270d10b15831",
     "lang": "de",
-    "text": "Dino beginnt mit dem Buchstaben D."
-  },
-  {
-    "key": "3b7fcb96ddb0c553",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Orange."
+    "text": "Auf Englisch heißt der Käse "
   },
   {
     "key": "3bb34b8381d60ded",
@@ -950,9 +920,9 @@
     "text": "Das sind 8 Herzen. Wir zählen zusammen bis 8."
   },
   {
-    "key": "3cbc22b28659efef",
+    "key": "3bfbdc48fc47ec7d",
     "lang": "de",
-    "text": "Das hier ist Pinguin."
+    "text": "Auf Englisch heißt der Stern "
   },
   {
     "key": "3de0dbab32e2de14",
@@ -965,14 +935,14 @@
     "text": "5 ist weniger als 6. Die Gruppe mit 5 hat weniger."
   },
   {
+    "key": "3ecc71de860e690c",
+    "lang": "de",
+    "text": "Womit fängt das Wort Apfel an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
     "key": "3ecda8c38ab01a0a",
     "lang": "de",
     "text": "Das Muster geht so weiter: Als Nächstes kommt ⭐."
-  },
-  {
-    "key": "3ed4304df7806e3b",
-    "lang": "de",
-    "text": "Auf Englisch heißt Löwe "
   },
   {
     "key": "3f2695ddcc11adb3",
@@ -988,6 +958,11 @@
     "key": "3f8ba5b7b1c79c45",
     "lang": "de",
     "text": "Das sind 10 Fische. Wir zählen zusammen bis 10."
+  },
+  {
+    "key": "3f96349dc0354f38",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: die Sonne."
   },
   {
     "key": "40f54eb6f14f01d3",
@@ -1015,11 +990,6 @@
     "text": "Hier sind 1 Bälle. Es kommen 1 dazu. Wie viele sind es zusammen?"
   },
   {
-    "key": "41a36d1e07dd6280",
-    "lang": "de",
-    "text": "Ente fängt an mit E."
-  },
-  {
     "key": "41d6d2732caf9331",
     "lang": "de",
     "text": "Eine Gruppe hat 1, die andere 2 Blumen."
@@ -1030,9 +1000,9 @@
     "text": "Wo sind mehr Sterne? Tippe auf die größere Gruppe."
   },
   {
-    "key": "4243c2e8838d471f",
+    "key": "427babff1405105e",
     "lang": "de",
-    "text": "Nase fängt an mit N."
+    "text": "Wo ist die Kuh? Tippe auf das richtige Bild."
   },
   {
     "key": "42bdb9580573c6e4",
@@ -1045,9 +1015,24 @@
     "text": "Suche ein lila Dreieck."
   },
   {
+    "key": "43af0c096485045d",
+    "lang": "de",
+    "text": "Auf Englisch heißt der Baum "
+  },
+  {
     "key": "43eb209d081b01ca",
     "lang": "de",
     "text": "Das ist ein grünes Dreieck."
+  },
+  {
+    "key": "441ef1426ebc4bb8",
+    "lang": "de",
+    "text": "Das Wort Elefant fängt an mit E."
+  },
+  {
+    "key": "4462558a806cd365",
+    "lang": "de",
+    "text": "Auf Englisch heißt der Löwe "
   },
   {
     "key": "447d74a02d736923",
@@ -1055,19 +1040,14 @@
     "text": "Das ist ein lila Dreieck."
   },
   {
-    "key": "449c027cb775e1ea",
+    "key": "448fb862012436e1",
     "lang": "de",
-    "text": "Womit fängt Kuh an? Tippe auf den Anfangsbuchstaben."
+    "text": "Wo ist die Sonne? Tippe auf das richtige Bild."
   },
   {
     "key": "44aea5864432c1ae",
     "lang": "de",
     "text": "Suche erst die Farbe orange, dann die Form Raute."
-  },
-  {
-    "key": "44cfbc3fda84069e",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Hund."
   },
   {
     "key": "451229f2af9e567f",
@@ -1080,11 +1060,6 @@
     "text": "Das ist ein rosa Herz."
   },
   {
-    "key": "45987368d243ef7f",
-    "lang": "de",
-    "text": "Auf Englisch heißt Milch "
-  },
-  {
     "key": "45bb544013d8631b",
     "lang": "de",
     "text": "Die Katze trinkt Milch."
@@ -1093,6 +1068,11 @@
     "key": "45bf8ccb8db8e5c5",
     "lang": "de",
     "text": "1 ist weniger als 2. Die Gruppe mit 1 hat weniger."
+  },
+  {
+    "key": "45e0b60e26af9fbd",
+    "lang": "de",
+    "text": "Das Wort Apfel fängt an mit A."
   },
   {
     "key": "45f80911bf4828bd",
@@ -1115,11 +1095,6 @@
     "text": "Suche erst die Farbe lila, dann die Form Herz."
   },
   {
-    "key": "46c90578a950bcd0",
-    "lang": "de",
-    "text": "Auf Englisch heißt Ball "
-  },
-  {
     "key": "47088876d75e5dcf",
     "lang": "de",
     "text": "Die Form hat die gleiche Gestalt."
@@ -1130,9 +1105,9 @@
     "text": "Das hier ist rot."
   },
   {
-    "key": "47aded1224bbfa3d",
+    "key": "47db604590d2c98d",
     "lang": "de",
-    "text": "Wo ist Fisch? Tippe auf das richtige Bild."
+    "text": "Das Wort Nase beginnt mit dem Buchstaben N."
   },
   {
     "key": "47e706abe9cca8bb",
@@ -1140,9 +1115,19 @@
     "text": "Suche erst die Farbe blau, dann die Form Stern."
   },
   {
-    "key": "4874618e1a39b81f",
+    "key": "48412ffe3d4a9b1a",
     "lang": "de",
-    "text": "Auf Englisch heißt Blume "
+    "text": "Womit fängt das Wort Ente an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
+    "key": "48598c691e20df20",
+    "lang": "de",
+    "text": "Das Wort Pinguin fängt an mit P."
+  },
+  {
+    "key": "48810856a0db0e4b",
+    "lang": "de",
+    "text": "Das hier ist die Sonne."
   },
   {
     "key": "48b8328db57a821e",
@@ -1170,11 +1155,6 @@
     "text": "Auf Englisch heißt lila "
   },
   {
-    "key": "4adf750b3e6d8d7b",
-    "lang": "de",
-    "text": "Das hier ist Fisch."
-  },
-  {
     "key": "4b0264003b971124",
     "lang": "de",
     "text": "Das sind 3 Äpfel. Wir zählen zusammen bis 3."
@@ -1185,9 +1165,19 @@
     "text": "5 ist mehr als 1. Die Gruppe mit 5 hat mehr."
   },
   {
+    "key": "4b7a06c4a11a1425",
+    "lang": "de",
+    "text": "Das Wort Ente beginnt mit dem Buchstaben E."
+  },
+  {
     "key": "4b954a824a0c7f1f",
     "lang": "de",
     "text": "Suche eine blaue Raute."
+  },
+  {
+    "key": "4ba326921f8f1f0c",
+    "lang": "de",
+    "text": "Das hier ist der Fisch."
   },
   {
     "key": "4bf552c501677630",
@@ -1215,14 +1205,14 @@
     "text": "Auf Englisch heißt 2 "
   },
   {
-    "key": "4cea29be08b49450",
-    "lang": "de",
-    "text": "Womit fängt Pinguin an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
     "key": "4d513868ace847ec",
     "lang": "de",
     "text": "7 ist mehr als 1. Die Gruppe mit 7 hat mehr."
+  },
+  {
+    "key": "4d52de87d2f97136",
+    "lang": "de",
+    "text": "Auf Englisch heißt der Hund "
   },
   {
     "key": "4d8060e77b8f5bdc",
@@ -1240,9 +1230,19 @@
     "text": "4 und 2 sind zusammen 6."
   },
   {
+    "key": "4f7dc66c8afbe937",
+    "lang": "de",
+    "text": "Das hier ist der Hund."
+  },
+  {
     "key": "4fa4f03387b2224c",
     "lang": "de",
     "text": "Ja, genau!"
+  },
+  {
+    "key": "500f0c7f341f1a50",
+    "lang": "de",
+    "text": "Auf Englisch heißt das Buch "
   },
   {
     "key": "5093b73b96dc2782",
@@ -1250,14 +1250,14 @@
     "text": "Eine Gruppe hat 1, die andere 3 Fische."
   },
   {
-    "key": "5103c063e3d1493e",
+    "key": "5093e86c8f0c761e",
     "lang": "de",
-    "text": "Das hier ist Eis."
+    "text": "Womit fängt das Wort Katze an? Tippe auf den Anfangsbuchstaben."
   },
   {
-    "key": "5121b5d85bf95ad3",
+    "key": "511557fd59696082",
     "lang": "de",
-    "text": "Womit fängt Löwe an? Tippe auf den Anfangsbuchstaben."
+    "text": "Das Wort Igel fängt an mit I."
   },
   {
     "key": "514bfd78166b5c50",
@@ -1275,11 +1275,6 @@
     "text": "Dieses Bild hat gefehlt."
   },
   {
-    "key": "51df3701e85a34f7",
-    "lang": "de",
-    "text": "Das hier ist Auto."
-  },
-  {
     "key": "52a1a46441cab73a",
     "lang": "de",
     "text": "Tippe auf die Farbe lila."
@@ -1288,11 +1283,6 @@
     "key": "532ad9441ed3a2fc",
     "lang": "de",
     "text": "Das sind 1 Blumen. Wir zählen zusammen bis 1."
-  },
-  {
-    "key": "53e9313a44ecbb47",
-    "lang": "de",
-    "text": "Das hier ist Blume."
   },
   {
     "key": "5420a00fafab3d62",
@@ -1310,14 +1300,19 @@
     "text": "7 ist mehr als 3. Die Gruppe mit 7 hat mehr."
   },
   {
-    "key": "55690c0d105aef02",
+    "key": "55e2da45c867df82",
     "lang": "de",
-    "text": "Wo ist Löwe? Tippe auf das richtige Bild."
+    "text": "Auf Englisch heißt das Haus "
   },
   {
-    "key": "572795c828a1efa0",
+    "key": "561b862050767453",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Ball."
+    "text": "Das Wort Baum beginnt mit dem Buchstaben B."
+  },
+  {
+    "key": "56ef2928218c4d75",
+    "lang": "de",
+    "text": "Das hier ist die Nase."
   },
   {
     "key": "57314931d94491b0",
@@ -1350,11 +1345,6 @@
     "text": "Wo sind weniger Blumen? Tippe auf die kleinere Gruppe."
   },
   {
-    "key": "58b22332bbd7f56e",
-    "lang": "de",
-    "text": "Das hier ist Dino."
-  },
-  {
     "key": "58c9f3ae4a7980d4",
     "lang": "de",
     "text": "Erst 3, dann zählst du 2 weiter."
@@ -1365,14 +1355,19 @@
     "text": "Zähle alle Herzen zusammen."
   },
   {
-    "key": "58ebbb73d53c9f23",
-    "lang": "de",
-    "text": "Ball beginnt mit dem Buchstaben B."
-  },
-  {
     "key": "5903d61d69bff701",
     "lang": "de",
     "text": "Welches Bild war zuerst dran?"
+  },
+  {
+    "key": "5935550f3233f005",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Dino."
+  },
+  {
+    "key": "5958624176e78849",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Pinguin."
   },
   {
     "key": "595c65f95a53b868",
@@ -1385,19 +1380,14 @@
     "text": "Hier sind 5 Blumen. Es kommen 3 dazu. Wie viele sind es zusammen?"
   },
   {
-    "key": "599e451b34a1b7ae",
+    "key": "59bd9752b6008529",
     "lang": "de",
-    "text": "Womit fängt Stern an? Tippe auf den Anfangsbuchstaben."
+    "text": "Das Wort Giraffe fängt an mit G."
   },
   {
     "key": "59ed126a5ace2488",
     "lang": "de",
     "text": "Suche einen rosa Kreis."
-  },
-  {
-    "key": "5a08d954916b511e",
-    "lang": "de",
-    "text": "Wo ist Pinguin? Tippe auf das richtige Bild."
   },
   {
     "key": "5a19bec418783594",
@@ -1410,14 +1400,29 @@
     "text": "Eine Gruppe hat 3, die andere 6 Blumen."
   },
   {
+    "key": "5aa353722ce69443",
+    "lang": "de",
+    "text": "Das Wort Fuchs fängt an mit F."
+  },
+  {
+    "key": "5ab63d7afc5d0040",
+    "lang": "de",
+    "text": "Das Wort Apfel beginnt mit dem Buchstaben A."
+  },
+  {
+    "key": "5b0017f5f3492940",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Elefant."
+  },
+  {
+    "key": "5b235daaba33fa68",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Ball."
+  },
+  {
     "key": "5b4a0b21ff30c985",
     "lang": "de",
     "text": "Suche erst die Farbe rosa, dann die Form Oval."
-  },
-  {
-    "key": "5b4b6539774ef13e",
-    "lang": "de",
-    "text": "Giraffe fängt an mit G."
   },
   {
     "key": "5b67919c348d1338",
@@ -1430,11 +1435,6 @@
     "text": "Suche ein lila Herz."
   },
   {
-    "key": "5b796b995a4c5439",
-    "lang": "de",
-    "text": "Das hier ist Mond."
-  },
-  {
     "key": "5b8e29609b7f2b70",
     "lang": "de",
     "text": "Suche einen roten Kreis."
@@ -1445,14 +1445,19 @@
     "text": "Das sind 9 Äpfel. Wir zählen zusammen bis 9."
   },
   {
+    "key": "5bfe55e5f3e216bb",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: die Kuh."
+  },
+  {
+    "key": "5c331f01dc120060",
+    "lang": "de",
+    "text": "Das hier ist der Elefant."
+  },
+  {
     "key": "5c524f712c5680d1",
     "lang": "de",
     "text": "Das sind 8 Sterne. Wir zählen zusammen bis 8."
-  },
-  {
-    "key": "5cf5b68d5780212d",
-    "lang": "de",
-    "text": "Rakete fängt an mit R."
   },
   {
     "key": "5d505a1abe1f07e5",
@@ -1460,19 +1465,9 @@
     "text": "Hier sind 2 Sterne. Es kommen 1 dazu. Wie viele sind es zusammen?"
   },
   {
-    "key": "5dc37f1189cca0a0",
-    "lang": "de",
-    "text": "Fuchs fängt an mit F."
-  },
-  {
     "key": "5e38f7c8d4e2acb1",
     "lang": "de",
     "text": "Das sind 1 Fische. Wir zählen zusammen bis 1."
-  },
-  {
-    "key": "5ebf9a5b7577b2ef",
-    "lang": "de",
-    "text": "Wo ist Rakete? Tippe auf das richtige Bild."
   },
   {
     "key": "5f0251886ca36690",
@@ -1485,6 +1480,11 @@
     "text": "Suche erst die Farbe grün, dann die Form Oval."
   },
   {
+    "key": "5f2665f7fff5d765",
+    "lang": "de",
+    "text": "Auf Englisch heißt der Bus "
+  },
+  {
     "key": "5f74a78130a1918b",
     "lang": "de",
     "text": "Hier sind 5 Fische. Es kommen 2 dazu. Wie viele sind es zusammen?"
@@ -1493,11 +1493,6 @@
     "key": "600ef5ad0fbb8c68",
     "lang": "de",
     "text": "Zähle alle Äpfel zusammen."
-  },
-  {
-    "key": "606f085b427fc0d6",
-    "lang": "de",
-    "text": "Wo ist Katze? Tippe auf das richtige Bild."
   },
   {
     "key": "609026ab8efde1da",
@@ -1510,29 +1505,9 @@
     "text": "Das Muster geht so weiter: Als Nächstes kommt ❤️."
   },
   {
-    "key": "61022641358a5ae2",
-    "lang": "de",
-    "text": "Auf Englisch heißt Vogel "
-  },
-  {
     "key": "610c730e94c8393e",
     "lang": "de",
     "text": "Erst 3, dann zählst du 4 weiter."
-  },
-  {
-    "key": "61135fefbc9e3d4b",
-    "lang": "de",
-    "text": "Eis fängt an mit E."
-  },
-  {
-    "key": "6124f05213cbddac",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Apfel."
-  },
-  {
-    "key": "612836c903563b4b",
-    "lang": "de",
-    "text": "Das hier ist Rakete."
   },
   {
     "key": "614397633a9b532c",
@@ -1540,9 +1515,9 @@
     "text": "3 und 5 sind zusammen 8."
   },
   {
-    "key": "614eb6e30e0c589b",
+    "key": "61d9a4ebcd2e9bb6",
     "lang": "de",
-    "text": "Wo ist Ball? Tippe auf das richtige Bild."
+    "text": "Wo ist die Maus? Tippe auf das richtige Bild."
   },
   {
     "key": "61e00dbd5f853bf5",
@@ -1565,34 +1540,14 @@
     "text": "Suche einen gelben Stern."
   },
   {
-    "key": "62b698e5e25bb386",
-    "lang": "de",
-    "text": "Auf Englisch heißt Haus "
-  },
-  {
     "key": "62c78b5d3e3ef659",
     "lang": "de",
     "text": "Suche einen orangen Kreis."
   },
   {
-    "key": "6309995d5f5d5073",
-    "lang": "de",
-    "text": "Womit fängt Orange an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
-    "key": "63451a69b42dee80",
-    "lang": "de",
-    "text": "Auf Englisch heißt Frosch "
-  },
-  {
     "key": "6348c700f198445f",
     "lang": "de",
     "text": "Beide Formen sind gleich: Rechteck."
-  },
-  {
-    "key": "635ceafd01de8cde",
-    "lang": "de",
-    "text": "Auf Englisch heißt Schwein "
   },
   {
     "key": "640716fc7cd40edc",
@@ -1618,11 +1573,6 @@
     "key": "64e3440c89f47bc5",
     "lang": "de",
     "text": "Probieren wir noch eine ähnliche Aufgabe."
-  },
-  {
-    "key": "6568fe123e5b6fbb",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Fisch."
   },
   {
     "key": "65996058f15f411b",
@@ -1665,9 +1615,14 @@
     "text": "Das sind 8 Blumen. Wir zählen zusammen bis 8."
   },
   {
-    "key": "682161c68ef49f6f",
+    "key": "68165601121e5486",
     "lang": "de",
-    "text": "Wo ist Baum? Tippe auf das richtige Bild."
+    "text": "Das hier ist der Baum."
+  },
+  {
+    "key": "68b97517d3f4bceb",
+    "lang": "de",
+    "text": "Auf Englisch heißt das Schwein "
   },
   {
     "key": "68ba6b3bd660c361",
@@ -1680,14 +1635,9 @@
     "text": "Tippe auf die Farbe rosa."
   },
   {
-    "key": "6a0ac835fe7de8b1",
+    "key": "6a4450744f051591",
     "lang": "de",
-    "text": "Auf Englisch heißt Hund "
-  },
-  {
-    "key": "6b574126e1e1529e",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Blume."
+    "text": "Womit fängt das Wort Tiger an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "6b850d79a9b02c43",
@@ -1698,6 +1648,11 @@
     "key": "6bdb9b9bab451486",
     "lang": "de",
     "text": "Das sind 2 Herzen. Wir zählen zusammen bis 2."
+  },
+  {
+    "key": "6be7f15da746a3ee",
+    "lang": "de",
+    "text": "Das Wort Vogel fängt an mit V."
   },
   {
     "key": "6bf80a46925ad4c6",
@@ -1730,6 +1685,11 @@
     "text": "Das ist eine rosa Raute."
   },
   {
+    "key": "6e47b18532cfc39f",
+    "lang": "de",
+    "text": "Das Wort Ball fängt an mit B."
+  },
+  {
     "key": "6e7a65e4b336a6a7",
     "lang": "de",
     "text": "Das ist eine lila Raute."
@@ -1740,6 +1700,16 @@
     "text": "2 und 2 sind zusammen 4."
   },
   {
+    "key": "6eff8e535f8cc5e2",
+    "lang": "de",
+    "text": "Das hier ist das Eis."
+  },
+  {
+    "key": "6ff1bdc5727adb37",
+    "lang": "de",
+    "text": "Auf Englisch heißt die Banane "
+  },
+  {
     "key": "702643405f5e5a02",
     "lang": "de",
     "text": "Suche ein rotes Rechteck."
@@ -1748,6 +1718,11 @@
     "key": "704ea65063effcaa",
     "lang": "de",
     "text": "Erst 5, dann zählst du 1 weiter."
+  },
+  {
+    "key": "705839da7a32b17b",
+    "lang": "de",
+    "text": "Das Wort Sonne fängt an mit S."
   },
   {
     "key": "70768bdf45dd2f0b",
@@ -1770,11 +1745,6 @@
     "text": "Das hier ist orange."
   },
   {
-    "key": "70e5bcb465b53353",
-    "lang": "de",
-    "text": "Auf Englisch heißt Zug "
-  },
-  {
     "key": "70fb0912f2ac82db",
     "lang": "de",
     "text": "Welche Gruppe hat 8 Fische?"
@@ -1795,24 +1765,24 @@
     "text": "Hier sind 7 Sterne. Das passt zur Zahl 7."
   },
   {
-    "key": "723e11e644365401",
-    "lang": "de",
-    "text": "Wo ist Dino? Tippe auf das richtige Bild."
-  },
-  {
     "key": "723e26d4a85e2a5b",
     "lang": "de",
     "text": "Hier sind 1 Fische. Es kommen 4 dazu. Wie viele sind es zusammen?"
   },
   {
-    "key": "728f165830c03ee5",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Nase."
-  },
-  {
     "key": "72aacdd9aa89c2ff",
     "lang": "de",
     "text": "Suche erst die Farbe gelb, dann die Form Quadrat."
+  },
+  {
+    "key": "72b6c67942b8e7a8",
+    "lang": "de",
+    "text": "Das Wort Rakete fängt an mit R."
+  },
+  {
+    "key": "72cb0af431097048",
+    "lang": "de",
+    "text": "Das Wort Mond beginnt mit dem Buchstaben M."
   },
   {
     "key": "731926f3f37d508f",
@@ -1840,9 +1810,9 @@
     "text": "3 und 2 sind zusammen 5."
   },
   {
-    "key": "738abfc344e5a956",
+    "key": "735bc0cd279430b9",
     "lang": "de",
-    "text": "Hund fängt an mit H."
+    "text": "Wo ist der Mond? Tippe auf das richtige Bild."
   },
   {
     "key": "73f1e1ad25c6f439",
@@ -1855,19 +1825,9 @@
     "text": "Auf Englisch heißt 9 "
   },
   {
-    "key": "747515c829270cbb",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Pinguin."
-  },
-  {
     "key": "74c0207791b26c7a",
     "lang": "de",
     "text": "Suche ein gelbes Herz."
-  },
-  {
-    "key": "74ec8fc3541100c9",
-    "lang": "de",
-    "text": "Fisch fängt an mit F."
   },
   {
     "key": "75468fd828d2180b",
@@ -1885,14 +1845,19 @@
     "text": "Das ist ein rosa Dreieck."
   },
   {
-    "key": "758b8907f0b1059b",
+    "key": "75acd798a2f40898",
     "lang": "de",
-    "text": "Baum beginnt mit dem Buchstaben B."
+    "text": "Das Wort Auto fängt an mit A."
   },
   {
     "key": "75c6cd3180dd5f7c",
     "lang": "de",
     "text": "Erst 2, dann zählst du 2 weiter."
+  },
+  {
+    "key": "763d59a2d286779e",
+    "lang": "de",
+    "text": "Das Wort Dino beginnt mit dem Buchstaben D."
   },
   {
     "key": "768c748ddf248a7d",
@@ -1905,9 +1870,24 @@
     "text": "Die richtige Gruppe hat genau 6 Äpfel."
   },
   {
+    "key": "77e0c705999eb4d6",
+    "lang": "de",
+    "text": "Das Wort Sonne beginnt mit dem Buchstaben S."
+  },
+  {
+    "key": "783a5005a26c32bc",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Fisch."
+  },
+  {
     "key": "7888d2d9cc1e3ff3",
     "lang": "en",
     "text": "car"
+  },
+  {
+    "key": "791936a41f9d611c",
+    "lang": "de",
+    "text": "Wo ist der Igel? Tippe auf das richtige Bild."
   },
   {
     "key": "794135f413f4a82b",
@@ -1920,11 +1900,6 @@
     "text": "Das sind 4 Fische. Wir zählen zusammen bis 4."
   },
   {
-    "key": "79cd654a1a3fb8bf",
-    "lang": "de",
-    "text": "Wo ist Orange? Tippe auf das richtige Bild."
-  },
-  {
     "key": "79ea5c0d8d6e7a9f",
     "lang": "de",
     "text": "Hier sind 3 Äpfel. Das passt zur Zahl 3."
@@ -1935,14 +1910,14 @@
     "text": "Das ist ein oranges Herz."
   },
   {
+    "key": "7ada0a4b8b1127cc",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Tiger."
+  },
+  {
     "key": "7b768f59b7e5a7fa",
     "lang": "de",
     "text": "Suche erst die Farbe rot, dann die Form Stern."
-  },
-  {
-    "key": "7c0fb422add1f429",
-    "lang": "de",
-    "text": "Apfel beginnt mit dem Buchstaben A."
   },
   {
     "key": "7c8d2c7664212fea",
@@ -1965,16 +1940,6 @@
     "text": "Suche ein rotes Dreieck."
   },
   {
-    "key": "7d4c545ef0df03d2",
-    "lang": "de",
-    "text": "Tiger fängt an mit T."
-  },
-  {
-    "key": "7d7b327af05c5b36",
-    "lang": "de",
-    "text": "Dieses Bild gehört nicht zu den Tiere."
-  },
-  {
     "key": "7e0d5b67408cb0d8",
     "lang": "de",
     "text": "Suche ein rotes Quadrat."
@@ -1988,11 +1953,6 @@
     "key": "7e9a0e1c8fb6e80e",
     "lang": "de",
     "text": "Die richtige Gruppe hat genau 8 Fische."
-  },
-  {
-    "key": "7ec323d820e0146a",
-    "lang": "de",
-    "text": "Womit fängt Fisch an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "7ecbc65713e0aed5",
@@ -2025,9 +1985,19 @@
     "text": "Hier sind 3 Äpfel. Es kommen 2 dazu. Wie viele sind es zusammen?"
   },
   {
+    "key": "80d34a3f01c83059",
+    "lang": "de",
+    "text": "Das Wort Kuh beginnt mit dem Buchstaben K."
+  },
+  {
     "key": "80e58d00d69ee29e",
     "lang": "de",
     "text": "Suche ein lila Oval."
+  },
+  {
+    "key": "81e18a0764399879",
+    "lang": "de",
+    "text": "Das hier ist die Kuh."
   },
   {
     "key": "820c43973f220802",
@@ -2040,19 +2010,29 @@
     "text": "Das ist die Farbe rosa, wie ein Schweinchen."
   },
   {
-    "key": "83767ea37695d2d5",
+    "key": "825966dac1d9fdf4",
     "lang": "de",
-    "text": "Das hier ist Igel."
+    "text": "Höre noch einmal genau hin: der Apfel."
+  },
+  {
+    "key": "82dfa4ea3355a445",
+    "lang": "de",
+    "text": "Wo ist der Elefant? Tippe auf das richtige Bild."
+  },
+  {
+    "key": "83190591562521d4",
+    "lang": "de",
+    "text": "Wo ist die Katze? Tippe auf das richtige Bild."
+  },
+  {
+    "key": "838ea54edc18e3ef",
+    "lang": "de",
+    "text": "Womit fängt das Wort Mond an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "83a1f6b5a193a18f",
     "lang": "de",
     "text": "Suche erst die Farbe rosa, dann die Form Herz."
-  },
-  {
-    "key": "84167573a529cf2f",
-    "lang": "de",
-    "text": "Auf Englisch heißt Ei "
   },
   {
     "key": "847ecd88cf41bb81",
@@ -2080,19 +2060,9 @@
     "text": "1 ist weniger als 8. Die Gruppe mit 1 hat weniger."
   },
   {
-    "key": "856f933b5d91f5be",
+    "key": "8594d9a404319d1b",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Dino."
-  },
-  {
-    "key": "857d78e7bcea68d3",
-    "lang": "de",
-    "text": "Elefant beginnt mit dem Buchstaben E."
-  },
-  {
-    "key": "85b530ba188b1288",
-    "lang": "de",
-    "text": "Pinguin fängt an mit P."
+    "text": "Womit fängt das Wort Hund an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "85bc52158840047f",
@@ -2100,24 +2070,19 @@
     "text": "Geschafft! Die Runde ist fertig!"
   },
   {
-    "key": "85e51c420e44a52b",
+    "key": "85ded7edbf076888",
     "lang": "de",
-    "text": "Wo ist Tiger? Tippe auf das richtige Bild."
+    "text": "Wo ist der Baum? Tippe auf das richtige Bild."
   },
   {
-    "key": "865fadb688e0795f",
+    "key": "8616e83b5eee29db",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Ente."
+    "text": "Das Wort Ball beginnt mit dem Buchstaben B."
   },
   {
     "key": "866d5f40ce2f7c3d",
     "lang": "de",
     "text": "Hier sind 1 Sterne. Es kommen 2 dazu. Wie viele sind es zusammen?"
-  },
-  {
-    "key": "86b265fd5a698d8a",
-    "lang": "de",
-    "text": "Orange fängt an mit O."
   },
   {
     "key": "8716848758ed1627",
@@ -2128,6 +2093,11 @@
     "key": "8746921c5f1d2919",
     "lang": "en",
     "text": "eight"
+  },
+  {
+    "key": "875021abe561c5f2",
+    "lang": "de",
+    "text": "Auf Englisch heißt das Ei "
   },
   {
     "key": "8772c2a97911ae96",
@@ -2145,6 +2115,11 @@
     "text": "Das sind 4 Äpfel. Wir zählen zusammen bis 4."
   },
   {
+    "key": "88b1161c77764f7d",
+    "lang": "de",
+    "text": "Womit fängt das Wort Ball an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
     "key": "8919bb6ae5dcd854",
     "lang": "de",
     "text": "Suche einen lila Kreis."
@@ -2153,11 +2128,6 @@
     "key": "89c4f2a3e78c357e",
     "lang": "de",
     "text": "Das sind 2 Blumen. Wir zählen zusammen bis 2."
-  },
-  {
-    "key": "8a1727a95428e45d",
-    "lang": "de",
-    "text": "Das hier ist Ente."
   },
   {
     "key": "8ab616371bc5ba0e",
@@ -2185,6 +2155,11 @@
     "text": "Das sind 4 Bälle. Wir zählen zusammen bis 4."
   },
   {
+    "key": "8c4583fe47b87e43",
+    "lang": "de",
+    "text": "Das Wort Nase fängt an mit N."
+  },
+  {
     "key": "8c5c973984ae6fc4",
     "lang": "de",
     "text": "Eine Gruppe hat 4, die andere 5 Blumen."
@@ -2195,24 +2170,9 @@
     "text": "Das sind 9 Blumen. Wir zählen zusammen bis 9."
   },
   {
-    "key": "8cae94a7a048c3ba",
-    "lang": "de",
-    "text": "Wo ist Maus? Tippe auf das richtige Bild."
-  },
-  {
     "key": "8d6a6491607c629e",
     "lang": "de",
     "text": "Suche einen grünen Stern."
-  },
-  {
-    "key": "8d750873b5c8f3fb",
-    "lang": "de",
-    "text": "Auf Englisch heißt Hut "
-  },
-  {
-    "key": "8dc7b61af0fc5f48",
-    "lang": "de",
-    "text": "Fuchs beginnt mit dem Buchstaben F."
   },
   {
     "key": "8e2120419d65b7c3",
@@ -2228,6 +2188,11 @@
     "key": "8e67567ac8b112cf",
     "lang": "de",
     "text": "Die richtige Gruppe hat genau 7 Sterne."
+  },
+  {
+    "key": "8e81a8dfcdfcb6c7",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Stern."
   },
   {
     "key": "8e82b7a251237e07",
@@ -2250,19 +2215,14 @@
     "text": "Das ist ein braunes Herz."
   },
   {
-    "key": "8fddc5b290b6e828",
+    "key": "907a358fa54492bd",
     "lang": "de",
-    "text": "Womit fängt Fuchs an? Tippe auf den Anfangsbuchstaben."
+    "text": "Womit fängt das Wort Löwe an? Tippe auf den Anfangsbuchstaben."
   },
   {
-    "key": "909fcca35aff1dfa",
+    "key": "909e00a800edd9eb",
     "lang": "de",
-    "text": "Womit fängt Auto an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
-    "key": "90a9174e0af2e169",
-    "lang": "de",
-    "text": "Ball fängt an mit B."
+    "text": "Auf Englisch heißt das Herz "
   },
   {
     "key": "90dbbbc947c354db",
@@ -2275,24 +2235,14 @@
     "text": "Das ist ein grünes Rechteck."
   },
   {
-    "key": "91916be3bb043ff9",
+    "key": "921a1462c955496b",
     "lang": "de",
-    "text": "Auf Englisch heißt Flugzeug "
-  },
-  {
-    "key": "92918df0e92aefa2",
-    "lang": "de",
-    "text": "Auf Englisch heißt Bus "
+    "text": "Das Wort Mond fängt an mit M."
   },
   {
     "key": "92c456e0c0c468b7",
     "lang": "de",
     "text": "Das ist ein gelbes Kreis."
-  },
-  {
-    "key": "92df99e7ec8030d6",
-    "lang": "de",
-    "text": "Das hier ist Fuchs."
   },
   {
     "key": "93542c684eaa4df6",
@@ -2320,6 +2270,11 @@
     "text": "Hier sind 8 Fische. Das passt zur Zahl 8."
   },
   {
+    "key": "93b34c6918deccb3",
+    "lang": "de",
+    "text": "Das hier ist der Vogel."
+  },
+  {
     "key": "93c0f263e17788b6",
     "lang": "de",
     "text": "Das ist ein blaues Kreis."
@@ -2340,14 +2295,14 @@
     "text": "Suche ein rosa Rechteck."
   },
   {
-    "key": "950375578ca0da9b",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Igel."
-  },
-  {
     "key": "95d9400bf99e6a9c",
     "lang": "de",
     "text": "Erst 3, dann zählst du 1 weiter."
+  },
+  {
+    "key": "95f3449bf3288f47",
+    "lang": "de",
+    "text": "Auf Englisch heißt die Erdbeere "
   },
   {
     "key": "96444ef58605b299",
@@ -2360,9 +2315,9 @@
     "text": "Das ist die Farbe braun, wie ein Baumstamm."
   },
   {
-    "key": "9663a10ac3706517",
+    "key": "965ac0eee41a1701",
     "lang": "de",
-    "text": "Mond fängt an mit M."
+    "text": "Wo ist die Giraffe? Tippe auf das richtige Bild."
   },
   {
     "key": "967d0764f095f9ec",
@@ -2395,6 +2350,16 @@
     "text": "Suche ein gelbes Quadrat."
   },
   {
+    "key": "978c89c90fc8aea4",
+    "lang": "de",
+    "text": "Das hier ist die Giraffe."
+  },
+  {
+    "key": "979fb4cd9f55a85f",
+    "lang": "de",
+    "text": "Das hier ist die Rakete."
+  },
+  {
     "key": "97d1cb76ab3686b0",
     "lang": "de",
     "text": "Erst 1, dann zählst du 1 weiter."
@@ -2405,39 +2370,19 @@
     "text": "Das sind 1 Sterne. Wir zählen zusammen bis 1."
   },
   {
+    "key": "9869770aa363c7c2",
+    "lang": "de",
+    "text": "Das hier ist der Pinguin."
+  },
+  {
     "key": "987194ae7f81b5aa",
     "lang": "de",
     "text": "Suche eine rote Raute."
   },
   {
-    "key": "98aa446f2eb7d4a4",
-    "lang": "de",
-    "text": "Womit fängt Blume an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
     "key": "98fb152fef32bfb8",
     "lang": "de",
     "text": "Suche erst die Farbe rosa, dann die Form Raute."
-  },
-  {
-    "key": "994693b5489947ad",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Maus."
-  },
-  {
-    "key": "996abf7e98087687",
-    "lang": "de",
-    "text": "Das hier ist Hund."
-  },
-  {
-    "key": "9a08173738b6e3db",
-    "lang": "de",
-    "text": "Das hier ist Elefant."
-  },
-  {
-    "key": "9a13cf540f4c95e6",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Löwe."
   },
   {
     "key": "9a189f5c92c76a3e",
@@ -2450,14 +2395,34 @@
     "text": "6 ist mehr als 2. Die Gruppe mit 6 hat mehr."
   },
   {
+    "key": "9aaa7a9c6a988e8a",
+    "lang": "de",
+    "text": "Auf Englisch heißt der Hut "
+  },
+  {
+    "key": "9aad608101ffaf1d",
+    "lang": "de",
+    "text": "Wo ist der Apfel? Tippe auf das richtige Bild."
+  },
+  {
+    "key": "9bb0eea2446a9aec",
+    "lang": "de",
+    "text": "Womit fängt das Wort Maus an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
+    "key": "9bca9af32d3fbfcc",
+    "lang": "de",
+    "text": "Das Wort Fuchs beginnt mit dem Buchstaben F."
+  },
+  {
     "key": "9c83e82f97c313ab",
     "lang": "de",
     "text": "Eine Gruppe hat 7, die andere 8 Blumen."
   },
   {
-    "key": "9cabb7eb2f6044ed",
+    "key": "9cacb55904e8282c",
     "lang": "de",
-    "text": "Auf Englisch heißt Katze "
+    "text": "Das Wort Hund fängt an mit H."
   },
   {
     "key": "9cacdff138e5b0d9",
@@ -2470,6 +2435,16 @@
     "text": "Eine Gruppe hat 4, die andere 8 Äpfel."
   },
   {
+    "key": "9cd69becebc658b7",
+    "lang": "de",
+    "text": "Das Wort Maus beginnt mit dem Buchstaben M."
+  },
+  {
+    "key": "9ce8ca797e3be198",
+    "lang": "de",
+    "text": "Das Wort Pinguin beginnt mit dem Buchstaben P."
+  },
+  {
     "key": "9cec7a2688940f7a",
     "lang": "de",
     "text": "Suche erst die Farbe gelb, dann die Form Stern."
@@ -2478,11 +2453,6 @@
     "key": "9d9310ff5ef98da6",
     "lang": "en",
     "text": "banana"
-  },
-  {
-    "key": "9db506fee3c501c5",
-    "lang": "de",
-    "text": "Löwe fängt an mit L."
   },
   {
     "key": "9dbe1db4b2141639",
@@ -2495,9 +2465,9 @@
     "text": "Suche einen blauen Kreis."
   },
   {
-    "key": "9e0bb5f294451400",
+    "key": "9e272696a252899d",
     "lang": "de",
-    "text": "Vogel beginnt mit dem Buchstaben V."
+    "text": "Auf Englisch heißt der Vogel "
   },
   {
     "key": "9f0d83a8a9dc4929",
@@ -2515,6 +2485,11 @@
     "text": "apple"
   },
   {
+    "key": "a0aed28c80dc3800",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Mond."
+  },
+  {
     "key": "a0bee878df77be08",
     "lang": "de",
     "text": "Schau dir die Formen noch einmal genau an."
@@ -2523,6 +2498,11 @@
     "key": "a10f4cbd92699db9",
     "lang": "de",
     "text": "Suche ein gelbes Rechteck."
+  },
+  {
+    "key": "a1129a42d21beee7",
+    "lang": "de",
+    "text": "Womit fängt das Wort Pinguin an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "a12b518c5ff89a14",
@@ -2538,6 +2518,11 @@
     "key": "a2103ca5459bbf8e",
     "lang": "de",
     "text": "Das sind 7 Blumen. Wir zählen zusammen bis 7."
+  },
+  {
+    "key": "a2c15b73f5abd882",
+    "lang": "de",
+    "text": "Das Wort Hund beginnt mit dem Buchstaben H."
   },
   {
     "key": "a2e7b430302279f4",
@@ -2568,6 +2553,11 @@
     "key": "a38a91d5f9ff0ca8",
     "lang": "de",
     "text": "Das ist einen Kreis."
+  },
+  {
+    "key": "a4058c3ba431d499",
+    "lang": "de",
+    "text": "Auf Englisch heißt das Auto "
   },
   {
     "key": "a426614563ce766a",
@@ -2615,11 +2605,6 @@
     "text": "Das ist ein rosa Stern."
   },
   {
-    "key": "a5d285a0b8f21586",
-    "lang": "de",
-    "text": "Blume fängt an mit B."
-  },
-  {
     "key": "a607086c1bcd80e6",
     "lang": "de",
     "text": "Das sind 10 Herzen. Wir zählen zusammen bis 10."
@@ -2645,19 +2630,9 @@
     "text": "Welche Gruppe hat 6 Äpfel?"
   },
   {
-    "key": "a687bf2ceed668b9",
-    "lang": "de",
-    "text": "Wo ist Blume? Tippe auf das richtige Bild."
-  },
-  {
     "key": "a695aaa141193b93",
     "lang": "de",
     "text": "Nachts sieht man Mond und Sterne."
-  },
-  {
-    "key": "a6a126293dc1dadc",
-    "lang": "de",
-    "text": "Auf Englisch heißt Käse "
   },
   {
     "key": "a7004de31a3b812e",
@@ -2675,14 +2650,14 @@
     "text": "Suche einen roten Stern."
   },
   {
+    "key": "a7c3431b7296c362",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: das Auto."
+  },
+  {
     "key": "a847cc9b46608d53",
     "lang": "en",
     "text": "book"
-  },
-  {
-    "key": "a89d8f5e9196af08",
-    "lang": "de",
-    "text": "Kuh beginnt mit dem Buchstaben K."
   },
   {
     "key": "a8ee0d56437ea17e",
@@ -2695,14 +2670,29 @@
     "text": "Mit der Zahnbürste putzt man die Zähne."
   },
   {
+    "key": "a9d92f507c41051a",
+    "lang": "de",
+    "text": "Womit fängt das Wort Elefant an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
     "key": "a9df4942356b9a0d",
     "lang": "de",
     "text": "3 und 4 sind zusammen 7."
   },
   {
+    "key": "a9e62a2749214d55",
+    "lang": "de",
+    "text": "Wo ist die Nase? Tippe auf das richtige Bild."
+  },
+  {
     "key": "a9ec5ee4f990649a",
     "lang": "de",
     "text": "Suche erst die Farbe blau, dann die Form Kreis."
+  },
+  {
+    "key": "aa025696fba2e259",
+    "lang": "de",
+    "text": "Das Wort Auto beginnt mit dem Buchstaben A."
   },
   {
     "key": "aa1d687155192ba6",
@@ -2713,6 +2703,16 @@
     "key": "aa238021ccac1cbf",
     "lang": "de",
     "text": "Suche erst die Farbe grün, dann die Form Stern."
+  },
+  {
+    "key": "aa6f89a1ecd74369",
+    "lang": "de",
+    "text": "Womit fängt das Wort Fuchs an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
+    "key": "aac2f0d5d00eac6f",
+    "lang": "de",
+    "text": "Das Wort Ente fängt an mit E."
   },
   {
     "key": "ab5d3439d4317fbc",
@@ -2740,24 +2740,9 @@
     "text": "Hier sind 5 Herzen. Es kommen 1 dazu. Wie viele sind es zusammen?"
   },
   {
-    "key": "ac0f6ebfb842a251",
-    "lang": "de",
-    "text": "Mond beginnt mit dem Buchstaben M."
-  },
-  {
-    "key": "ac7e0f856419eeed",
-    "lang": "de",
-    "text": "Das hier ist Maus."
-  },
-  {
     "key": "ac841ae2bf7dff93",
     "lang": "de",
     "text": "Die richtige Gruppe hat genau 1 Sterne."
-  },
-  {
-    "key": "aca1381233dbba47",
-    "lang": "de",
-    "text": "Womit fängt Elefant an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "aca2a749f69cd8ec",
@@ -2785,16 +2770,6 @@
     "text": "Das ist ein grünes Herz."
   },
   {
-    "key": "ad607482fae4ff22",
-    "lang": "de",
-    "text": "Tiger beginnt mit dem Buchstaben T."
-  },
-  {
-    "key": "adc852465f58fd99",
-    "lang": "de",
-    "text": "Womit fängt Ball an? Tippe auf den Anfangsbuchstaben."
-  },
-  {
     "key": "ae3f8472ff7baeb0",
     "lang": "de",
     "text": "Suche eine braune Raute."
@@ -2813,6 +2788,11 @@
     "key": "af0bc59b48ae62fd",
     "lang": "de",
     "text": "Eine Gruppe hat 6, die andere 7 Bälle."
+  },
+  {
+    "key": "af17c55e857ccd82",
+    "lang": "de",
+    "text": "Das Wort Stern beginnt mit dem Buchstaben S."
   },
   {
     "key": "af366743161014b8",
@@ -2860,19 +2840,14 @@
     "text": "Wo sind weniger Herzen? Tippe auf die kleinere Gruppe."
   },
   {
-    "key": "b1874f45a80e90e8",
+    "key": "b10ad225378494f1",
     "lang": "de",
-    "text": "Maus fängt an mit M."
+    "text": "Womit fängt das Wort Eis an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "b19168249bcb3299",
     "lang": "de",
     "text": "Eine Gruppe hat 3, die andere 8 Herzen."
-  },
-  {
-    "key": "b19ac0c70ab6566f",
-    "lang": "de",
-    "text": "Wo ist Haus? Tippe auf das richtige Bild."
   },
   {
     "key": "b1af3bb1395805c2",
@@ -2915,14 +2890,19 @@
     "text": "Suche ein blaues Quadrat."
   },
   {
+    "key": "b3c664529e867896",
+    "lang": "de",
+    "text": "Das Wort Vogel beginnt mit dem Buchstaben V."
+  },
+  {
     "key": "b3dd6e90cc784f0e",
     "lang": "de",
     "text": "Schau, wie sich die Bilder abwechseln."
   },
   {
-    "key": "b45f3cef054222c9",
+    "key": "b449dbd96f9a5338",
     "lang": "de",
-    "text": "Auf Englisch heißt Auto "
+    "text": "Das Wort Tiger beginnt mit dem Buchstaben T."
   },
   {
     "key": "b4608cf38b731e78",
@@ -2935,14 +2915,19 @@
     "text": "4 und 1 sind zusammen 5."
   },
   {
+    "key": "b4ea7b367fe5938d",
+    "lang": "de",
+    "text": "Das hier ist die Katze."
+  },
+  {
     "key": "b5043f690d7ca503",
     "lang": "de",
     "text": "Erst 4, dann zählst du 3 weiter."
   },
   {
-    "key": "b50f7f2059b0c95d",
+    "key": "b507b602c4a22d7a",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Vogel."
+    "text": "Wo ist der Fuchs? Tippe auf das richtige Bild."
   },
   {
     "key": "b540e1b854d920fa",
@@ -2950,19 +2935,14 @@
     "text": "Suche eine rosa Raute."
   },
   {
-    "key": "b558f8be88c8efb9",
+    "key": "b5b3f93abe79c20b",
     "lang": "de",
-    "text": "Womit fängt Sonne an? Tippe auf den Anfangsbuchstaben."
+    "text": "Das Wort Kuh fängt an mit K."
   },
   {
     "key": "b5f38d9203524b13",
     "lang": "de",
     "text": "Suche ein rotes Oval."
-  },
-  {
-    "key": "b6536bb02e5579c0",
-    "lang": "de",
-    "text": "Wo ist Mond? Tippe auf das richtige Bild."
   },
   {
     "key": "b6c12b9d21a4f2e0",
@@ -2985,14 +2965,24 @@
     "text": "Das ist ein rosa Kreis."
   },
   {
+    "key": "b82d491485570a0a",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: die Blume."
+  },
+  {
+    "key": "b856b8bb58b6fe65",
+    "lang": "de",
+    "text": "Das Wort Haus fängt an mit H."
+  },
+  {
+    "key": "b85d82a8879b7b11",
+    "lang": "de",
+    "text": "Auf Englisch heißt der Apfel "
+  },
+  {
     "key": "b8daf720b71607b6",
     "lang": "de",
     "text": "Wo sind weniger Bälle? Tippe auf die kleinere Gruppe."
-  },
-  {
-    "key": "b941f08e8d22bb30",
-    "lang": "de",
-    "text": "Orange beginnt mit dem Buchstaben O."
   },
   {
     "key": "b94b56595c10b49c",
@@ -3030,9 +3020,9 @@
     "text": "Suche erst die Farbe braun, dann die Form Quadrat."
   },
   {
-    "key": "ba56f1cc25c7bfa4",
+    "key": "ba3c6611387dfea6",
     "lang": "de",
-    "text": "Womit fängt Ente an? Tippe auf den Anfangsbuchstaben."
+    "text": "Das hier ist die Blume."
   },
   {
     "key": "ba972c1545060199",
@@ -3040,9 +3030,14 @@
     "text": "Beide Formen sind gleich: Kreis."
   },
   {
-    "key": "bafc8f0389567652",
+    "key": "baa861b2dd204326",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Rakete."
+    "text": "Womit fängt das Wort Haus an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
+    "key": "baf2feaf347a33df",
+    "lang": "de",
+    "text": "Auf Englisch heißt der Fisch "
   },
   {
     "key": "bc296560082d60f3",
@@ -3070,14 +3065,14 @@
     "text": "duck"
   },
   {
+    "key": "be536e1165c35bdb",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Vogel."
+  },
+  {
     "key": "be5a796ae330859f",
     "lang": "de",
     "text": "Hier sind 4 Fische. Es kommen 1 dazu. Wie viele sind es zusammen?"
-  },
-  {
-    "key": "bf129004549ecf60",
-    "lang": "de",
-    "text": "Auf Englisch heißt Boot "
   },
   {
     "key": "bf62b93eb9fc5ff7",
@@ -3085,19 +3080,29 @@
     "text": "Suche erst die Farbe braun, dann die Form Herz."
   },
   {
+    "key": "bfe22c64821bd6f4",
+    "lang": "de",
+    "text": "Womit fängt das Wort Auto an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
     "key": "bfe8ccb3c75382a7",
     "lang": "de",
     "text": "Schau dir alle Farben noch einmal an."
   },
   {
+    "key": "c01d1a515c649d23",
+    "lang": "de",
+    "text": "Womit fängt das Wort Sonne an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
+    "key": "c15d796badea92e0",
+    "lang": "de",
+    "text": "Auf Englisch heißt die Kirsche "
+  },
+  {
     "key": "c184d2183de0f057",
     "lang": "de",
     "text": "Hier sind 4 Sterne. Es kommen 2 dazu. Wie viele sind es zusammen?"
-  },
-  {
-    "key": "c1aaa2050688b833",
-    "lang": "de",
-    "text": "Dino fängt an mit D."
   },
   {
     "key": "c216c84a265ac76d",
@@ -3130,14 +3135,14 @@
     "text": "Das sind 9 Herzen. Wir zählen zusammen bis 9."
   },
   {
-    "key": "c2bc4d1dfcca2cb6",
-    "lang": "de",
-    "text": "Wo ist Nase? Tippe auf das richtige Bild."
-  },
-  {
     "key": "c2cbc16b7aa2c17d",
     "lang": "de",
     "text": "1 und 2 sind zusammen 3."
+  },
+  {
+    "key": "c30c85f589b6bd70",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Baum."
   },
   {
     "key": "c3232dbff9a950fa",
@@ -3155,9 +3160,19 @@
     "text": "dog"
   },
   {
+    "key": "c470529b680bf441",
+    "lang": "de",
+    "text": "Das Wort Dino fängt an mit D."
+  },
+  {
     "key": "c4833c3fe3e99705",
     "lang": "de",
     "text": "Das hier ist rosa."
+  },
+  {
+    "key": "c48776c4aca1aad5",
+    "lang": "de",
+    "text": "Das Wort Fisch fängt an mit F."
   },
   {
     "key": "c48a7f0fd8e41676",
@@ -3175,19 +3190,24 @@
     "text": "Das ist eine grüne Raute."
   },
   {
+    "key": "c5180bc5bb599b72",
+    "lang": "de",
+    "text": "Das Wort Löwe fängt an mit L."
+  },
+  {
     "key": "c54c16d3d34f3624",
     "lang": "de",
     "text": "Hier sind 2 Fische. Es kommen 2 dazu. Wie viele sind es zusammen?"
   },
   {
+    "key": "c5a3c61dd06b20c0",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Igel."
+  },
+  {
     "key": "c5bc97988161f945",
     "lang": "en",
     "text": "green"
-  },
-  {
-    "key": "c658b878cffc4bdd",
-    "lang": "de",
-    "text": "Auf Englisch heißt Fisch "
   },
   {
     "key": "c6645bf82d96e21d",
@@ -3210,19 +3230,9 @@
     "text": "strawberry"
   },
   {
-    "key": "c70ba9cd92300eb6",
-    "lang": "de",
-    "text": "Wo ist Sonne? Tippe auf das richtige Bild."
-  },
-  {
     "key": "c71677257f74b3a8",
     "lang": "de",
     "text": "Suche erst die Farbe orange, dann die Form Oval."
-  },
-  {
-    "key": "c71f10b7ed41852e",
-    "lang": "de",
-    "text": "Womit fängt Maus an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "c72f52addc8b4d64",
@@ -3235,24 +3245,9 @@
     "text": "Erst 3, dann zählst du 3 weiter."
   },
   {
-    "key": "c77efc8fb0e09adb",
-    "lang": "de",
-    "text": "Hund beginnt mit dem Buchstaben H."
-  },
-  {
-    "key": "c7948a42a1a30657",
-    "lang": "de",
-    "text": "Ente beginnt mit dem Buchstaben E."
-  },
-  {
     "key": "c79827f0038f28b1",
     "lang": "de",
     "text": "Eine Gruppe hat 2, die andere 8 Fische."
-  },
-  {
-    "key": "c89a81609e29d960",
-    "lang": "de",
-    "text": "Auf Englisch heißt Stern "
   },
   {
     "key": "c8c918b0d495cc92",
@@ -3263,11 +3258,6 @@
     "key": "c900340e1941c832",
     "lang": "en",
     "text": "brown"
-  },
-  {
-    "key": "c967cd2b1ab1ac8b",
-    "lang": "de",
-    "text": "Rakete beginnt mit dem Buchstaben R."
   },
   {
     "key": "c99d9e1cd9076990",
@@ -3295,9 +3285,9 @@
     "text": "Das ist eine gelbe Raute."
   },
   {
-    "key": "cb6574113fdbf4e7",
+    "key": "cae85e0ab04e571a",
     "lang": "de",
-    "text": "Auf Englisch heißt Kuh "
+    "text": "Höre noch einmal genau hin: das Haus."
   },
   {
     "key": "cc395cf67c8e3bdf",
@@ -3305,19 +3295,24 @@
     "text": "Zähle bei jeder Gruppe nach."
   },
   {
+    "key": "cca7133999734ed1",
+    "lang": "de",
+    "text": "Womit fängt das Wort Stern an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
     "key": "ccaea5408213c8b6",
     "lang": "de",
     "text": "Suche erst die Farbe blau, dann die Form Oval."
   },
   {
+    "key": "ccc223442baa7b96",
+    "lang": "de",
+    "text": "Das hier ist das Auto."
+  },
+  {
     "key": "ccd416947eb0a191",
     "lang": "de",
     "text": "Schau dir die Bilder an. Welches passt?"
-  },
-  {
-    "key": "cd0d448a93c0a2f9",
-    "lang": "de",
-    "text": "Womit fängt Haus an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "cd9f035b459bac0d",
@@ -3335,11 +3330,6 @@
     "text": "Aufs Brot kommt Butter."
   },
   {
-    "key": "ce25faa631d99b0f",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Baum."
-  },
-  {
     "key": "ce441bab8b29f5ac",
     "lang": "de",
     "text": "Die Mütze trägt man auf dem Kopf."
@@ -3355,19 +3345,19 @@
     "text": "Beide Formen sind gleich: Dreieck."
   },
   {
+    "key": "cf920765553dcab7",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Fuchs."
+  },
+  {
+    "key": "d0279627b97ad5e1",
+    "lang": "de",
+    "text": "Das Wort Blume beginnt mit dem Buchstaben B."
+  },
+  {
     "key": "d09c1c762c5f2db5",
     "lang": "de",
     "text": "1 ist weniger als 4. Die Gruppe mit 1 hat weniger."
-  },
-  {
-    "key": "d0ae48e01b9f2d8b",
-    "lang": "de",
-    "text": "Auf Englisch heißt Sonne "
-  },
-  {
-    "key": "d12a43a78bb88076",
-    "lang": "de",
-    "text": "Das hier ist Vogel."
   },
   {
     "key": "d146911ce1e81ee7",
@@ -3380,9 +3370,19 @@
     "text": "grapes"
   },
   {
-    "key": "d241327df2801734",
+    "key": "d16ffe4dba84bc78",
     "lang": "de",
-    "text": "Vogel fängt an mit V."
+    "text": "Auf Englisch heißt das Flugzeug "
+  },
+  {
+    "key": "d19c2a494652689b",
+    "lang": "de",
+    "text": "Wo ist das Eis? Tippe auf das richtige Bild."
+  },
+  {
+    "key": "d1a52616234f6a7f",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: der Hund."
   },
   {
     "key": "d2c44ae66aa3056e",
@@ -3410,6 +3410,11 @@
     "text": "Erst 1, dann zählst du 3 weiter."
   },
   {
+    "key": "d3b0d36fab448977",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: die Katze."
+  },
+  {
     "key": "d3b7f8b86ff2049e",
     "lang": "de",
     "text": "1 und 1 sind zusammen 2."
@@ -3425,9 +3430,19 @@
     "text": "Drei Bilder gehören zusammen. Eines nicht."
   },
   {
-    "key": "d5694264655c185b",
+    "key": "d4be9818fbea1f35",
     "lang": "de",
-    "text": "Womit fängt Vogel an? Tippe auf den Anfangsbuchstaben."
+    "text": "Das Wort Elefant beginnt mit dem Buchstaben E."
+  },
+  {
+    "key": "d504578cc28483e7",
+    "lang": "de",
+    "text": "Womit fängt das Wort Dino an? Tippe auf den Anfangsbuchstaben."
+  },
+  {
+    "key": "d5266ac9ff6f8f17",
+    "lang": "de",
+    "text": "Wo ist der Stern? Tippe auf das richtige Bild."
   },
   {
     "key": "d5b6ea0b3d681ac6",
@@ -3445,14 +3460,14 @@
     "text": "Auf Englisch heißt 4 "
   },
   {
-    "key": "d60448fad826a6e7",
-    "lang": "de",
-    "text": "Auf Englisch heißt Herz "
-  },
-  {
     "key": "d616d9a2126e3578",
     "lang": "de",
     "text": "Das ist ein Dreieck."
+  },
+  {
+    "key": "d67b9a6c60af0cab",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: die Nase."
   },
   {
     "key": "d700f5ab37849176",
@@ -3470,14 +3485,19 @@
     "text": "4 ist weniger als 7. Die Gruppe mit 4 hat weniger."
   },
   {
-    "key": "d7f785cbaac78005",
+    "key": "d82b3da9453a44e3",
     "lang": "de",
-    "text": "Wo ist Kuh? Tippe auf das richtige Bild."
+    "text": "Womit fängt das Wort Blume an? Tippe auf den Anfangsbuchstaben."
   },
   {
-    "key": "d8946cd97f7e1b45",
+    "key": "d90cb845f8f402c9",
     "lang": "de",
-    "text": "Wo ist Apfel? Tippe auf das richtige Bild."
+    "text": "Das Wort Löwe beginnt mit dem Buchstaben L."
+  },
+  {
+    "key": "d9ad0dd90a69659e",
+    "lang": "de",
+    "text": "Das Wort Eis fängt an mit E."
   },
   {
     "key": "da7fa1b7d2587508",
@@ -3485,14 +3505,19 @@
     "text": "Beide Formen sind gleich: Stern."
   },
   {
+    "key": "da94d1f3b25da6a0",
+    "lang": "de",
+    "text": "Wo ist der Pinguin? Tippe auf das richtige Bild."
+  },
+  {
     "key": "dab15eb18ee4dde4",
     "lang": "en",
     "text": "house"
   },
   {
-    "key": "db35cf4e8f89601d",
+    "key": "dad12d78bd394a13",
     "lang": "de",
-    "text": "Das hier ist Tiger."
+    "text": "Auf Englisch heißt der Frosch "
   },
   {
     "key": "db64076324d81387",
@@ -3520,9 +3545,19 @@
     "text": "Eine Gruppe hat 2, die andere 3 Herzen."
   },
   {
+    "key": "dcc7b47ce3b5636d",
+    "lang": "de",
+    "text": "Auf Englisch heißt das Pferd "
+  },
+  {
     "key": "dcea8bb61916fc75",
     "lang": "de",
     "text": "Suche erst die Farbe rot, dann die Form Herz."
+  },
+  {
+    "key": "dd123c049be22f99",
+    "lang": "de",
+    "text": "Wo ist die Blume? Tippe auf das richtige Bild."
   },
   {
     "key": "dd12bd490e803075",
@@ -3530,9 +3565,9 @@
     "text": "Eine Gruppe hat 5, die andere 8 Bälle."
   },
   {
-    "key": "dd873efa0c0af6e5",
+    "key": "de07b4173966ac20",
     "lang": "de",
-    "text": "Das hier ist Sonne."
+    "text": "Das passt nicht dazu, weil es keine Frucht ist. Es ist ein Fahrzeug. Die anderen drei sind Früchte."
   },
   {
     "key": "df1d5c972d5bed26",
@@ -3548,21 +3583,6 @@
     "key": "dfa7f96de3d739da",
     "lang": "de",
     "text": "Das hier ist blau."
-  },
-  {
-    "key": "dfc1ee3946c714d9",
-    "lang": "de",
-    "text": "Nase beginnt mit dem Buchstaben N."
-  },
-  {
-    "key": "e071f10e5c18b0ee",
-    "lang": "de",
-    "text": "Auf Englisch heißt Buch "
-  },
-  {
-    "key": "e0a780b2a25449cd",
-    "lang": "de",
-    "text": "Das hier ist Nase."
   },
   {
     "key": "e0bb65191703d91e",
@@ -3588,11 +3608,6 @@
     "key": "e1d3dcdbe5cd968f",
     "lang": "de",
     "text": "Suche ein rosa Dreieck."
-  },
-  {
-    "key": "e22b9c62b105e61e",
-    "lang": "de",
-    "text": "Maus beginnt mit dem Buchstaben M."
   },
   {
     "key": "e262a4bb6cd3b29a",
@@ -3645,9 +3660,9 @@
     "text": "Erst 2, dann zählst du 5 weiter."
   },
   {
-    "key": "e4dc89993b585c7b",
+    "key": "e4d346f0d4b6196d",
     "lang": "de",
-    "text": "Fisch beginnt mit dem Buchstaben F."
+    "text": "Das Wort Tiger fängt an mit T."
   },
   {
     "key": "e53351e494d6425c",
@@ -3660,19 +3675,14 @@
     "text": "Suche einen Kreis."
   },
   {
+    "key": "e5a22b5759369f7a",
+    "lang": "de",
+    "text": "Das Wort Haus beginnt mit dem Buchstaben H."
+  },
+  {
     "key": "e62564550e412301",
     "lang": "en",
     "text": "pig"
-  },
-  {
-    "key": "e665e2a0e65dbca8",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Stern."
-  },
-  {
-    "key": "e6a17bcb8c0b1442",
-    "lang": "de",
-    "text": "Wo ist Fuchs? Tippe auf das richtige Bild."
   },
   {
     "key": "e6f0f212bfa0b79f",
@@ -3680,19 +3690,9 @@
     "text": "Super gemacht!"
   },
   {
-    "key": "e758ef17623ec5fb",
-    "lang": "de",
-    "text": "Elefant fängt an mit E."
-  },
-  {
     "key": "e7cf5d88b37b1297",
     "lang": "de",
     "text": "Das sind 5 Herzen. Wir zählen zusammen bis 5."
-  },
-  {
-    "key": "e7e5e70ba196f480",
-    "lang": "de",
-    "text": "Dieses Bild gehört nicht zu den Früchte."
   },
   {
     "key": "e881d0c1caa97d87",
@@ -3700,14 +3700,19 @@
     "text": "Das ist einen Stern."
   },
   {
-    "key": "e88405a3744bf592",
-    "lang": "de",
-    "text": "Apfel fängt an mit A."
-  },
-  {
     "key": "e88844886f4be6b1",
     "lang": "de",
     "text": "Das ist die Farbe grün, wie das Gras."
+  },
+  {
+    "key": "e8b559c3019a99a8",
+    "lang": "de",
+    "text": "Auf Englisch heißt die Sonne "
+  },
+  {
+    "key": "e8c87e4c53f5d551",
+    "lang": "de",
+    "text": "Das passt nicht dazu, weil es kein Kleidungsstück ist. Es ist ein Tier. Die anderen drei sind Kleidungsstücke."
   },
   {
     "key": "e91f9c30d54f21ab",
@@ -3715,9 +3720,14 @@
     "text": "8 ist mehr als 2. Die Gruppe mit 8 hat mehr."
   },
   {
-    "key": "e9ba5fe9d6af4cbd",
+    "key": "e94b1386c107dae4",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Giraffe."
+    "text": "Das Wort Katze beginnt mit dem Buchstaben K."
+  },
+  {
+    "key": "e98dfc39b6c0d489",
+    "lang": "de",
+    "text": "Höre noch einmal genau hin: die Ente."
   },
   {
     "key": "e9c3945b1271a9df",
@@ -3740,11 +3750,6 @@
     "text": "Hier sind 3 Äpfel. Es kommen 4 dazu. Wie viele sind es zusammen?"
   },
   {
-    "key": "eb05dc29818200c5",
-    "lang": "de",
-    "text": "Das hier ist Löwe."
-  },
-  {
     "key": "eb1ea747d6547244",
     "lang": "de",
     "text": "Es ist die Farbe rot."
@@ -3765,24 +3770,39 @@
     "text": "Eine Gruppe hat 1, die andere 7 Sterne."
   },
   {
-    "key": "ef4b4cb00290ab78",
-    "lang": "de",
-    "text": "Haus fängt an mit H."
-  },
-  {
     "key": "ef7fb47b88c14126",
     "lang": "en",
     "text": "plane"
   },
   {
-    "key": "efd7348ca7e2536a",
-    "lang": "de",
-    "text": "Katze beginnt mit dem Buchstaben K."
-  },
-  {
     "key": "efe62da1151b3fe1",
     "lang": "de",
     "text": "Welche Gruppe hat 5 Fische?"
+  },
+  {
+    "key": "eff560601df260fa",
+    "lang": "de",
+    "text": "Das hier ist der Ball."
+  },
+  {
+    "key": "f0460049e4c17fda",
+    "lang": "de",
+    "text": "Das Wort Blume fängt an mit B."
+  },
+  {
+    "key": "f08b38daa642b1f5",
+    "lang": "de",
+    "text": "Wo ist der Vogel? Tippe auf das richtige Bild."
+  },
+  {
+    "key": "f0a8a738a948b66e",
+    "lang": "de",
+    "text": "Wo ist der Dino? Tippe auf das richtige Bild."
+  },
+  {
+    "key": "f0a908d6a226e9cc",
+    "lang": "de",
+    "text": "Wo ist die Orange? Tippe auf das richtige Bild."
   },
   {
     "key": "f0c9f2dd7a582aaf",
@@ -3795,19 +3815,19 @@
     "text": "Suche erst die Farbe blau, dann die Form Herz."
   },
   {
-    "key": "f15465606c32bca7",
+    "key": "f16910d2db2df33c",
     "lang": "de",
-    "text": "Pinguin beginnt mit dem Buchstaben P."
+    "text": "Das passt nicht dazu, weil es kein Tier ist. Es ist eine Frucht. Die anderen drei sind Tiere."
   },
   {
-    "key": "f1aef8e783ec2223",
+    "key": "f2518808397716d6",
     "lang": "de",
-    "text": "Wo ist Eis? Tippe auf das richtige Bild."
+    "text": "Das Wort Maus fängt an mit M."
   },
   {
-    "key": "f35dc3643bb3e4f0",
+    "key": "f2c7fd76369a1bce",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Tiger."
+    "text": "Höre noch einmal genau hin: die Giraffe."
   },
   {
     "key": "f37247326a0150b6",
@@ -3815,19 +3835,14 @@
     "text": "Gut durchgehalten! Beim nächsten Mal klappt es noch besser."
   },
   {
-    "key": "f373527ff877756b",
-    "lang": "de",
-    "text": "Höre noch einmal genau hin: Eis."
-  },
-  {
     "key": "f3c62702689c13e5",
     "lang": "en",
     "text": "fish"
   },
   {
-    "key": "f413029be301313d",
+    "key": "f3ffd05f7b26c119",
     "lang": "de",
-    "text": "Löwe beginnt mit dem Buchstaben L."
+    "text": "Das hier ist die Orange."
   },
   {
     "key": "f4cb2da587cf8667",
@@ -3845,11 +3860,6 @@
     "text": "2 und 4 sind zusammen 6."
   },
   {
-    "key": "f62bad37ba75314e",
-    "lang": "de",
-    "text": "Giraffe beginnt mit dem Buchstaben G."
-  },
-  {
     "key": "f6e2d7c09fd3b528",
     "lang": "de",
     "text": "Welche Gruppe hat 1 Sterne?"
@@ -3860,19 +3870,19 @@
     "text": "Das ist ein oranges Oval."
   },
   {
-    "key": "f7dcc511949090ad",
-    "lang": "de",
-    "text": "Auf Englisch heißt Brot "
-  },
-  {
     "key": "f7deead4b7265e24",
     "lang": "en",
     "text": "bus"
   },
   {
-    "key": "f82e0cf55d1b8d3e",
+    "key": "f8001b4f5e59abd2",
     "lang": "de",
-    "text": "Auf Englisch heißt Kirsche "
+    "text": "Auf Englisch heißt der Schuh "
+  },
+  {
+    "key": "f80386a48a95a9e5",
+    "lang": "de",
+    "text": "Das hier ist der Mond."
   },
   {
     "key": "f844ef55fdae8517",
@@ -3895,6 +3905,11 @@
     "text": "Suche erst die Farbe gelb, dann die Form Herz."
   },
   {
+    "key": "f8ee0977f0c43816",
+    "lang": "de",
+    "text": "Wo ist der Fisch? Tippe auf das richtige Bild."
+  },
+  {
     "key": "f9978b0a17b27dcd",
     "lang": "de",
     "text": "Hier sind 1 Herzen. Es kommen 5 dazu. Wie viele sind es zusammen?"
@@ -3903,16 +3918,6 @@
     "key": "f9c7496267ceb903",
     "lang": "de",
     "text": "Das ist ein gelbes Dreieck."
-  },
-  {
-    "key": "f9d5b619d80df750",
-    "lang": "de",
-    "text": "Sonne beginnt mit dem Buchstaben S."
-  },
-  {
-    "key": "f9de0e614f9b8d0c",
-    "lang": "de",
-    "text": "Auf Englisch heißt Apfel "
   },
   {
     "key": "fa4109d25722600c",
@@ -3930,11 +3935,6 @@
     "text": "Überlege, was zusammen benutzt wird."
   },
   {
-    "key": "fab59a9a41912da9",
-    "lang": "de",
-    "text": "Das hier ist Baum."
-  },
-  {
     "key": "fae2c765c35ee030",
     "lang": "en",
     "text": "two"
@@ -3950,9 +3950,9 @@
     "text": "Das ist ein oranges Kreis."
   },
   {
-    "key": "fb650b3642aa029c",
+    "key": "fb6b2c32f13fb136",
     "lang": "de",
-    "text": "Wo ist Auto? Tippe auf das richtige Bild."
+    "text": "Auf Englisch heißt die Ente "
   },
   {
     "key": "fc3a04db62e5cd97",
@@ -3970,9 +3970,9 @@
     "text": "2 und 1 sind zusammen 3."
   },
   {
-    "key": "fcc67d801fbf6ebd",
+    "key": "fccd5dc00fdc8f2a",
     "lang": "de",
-    "text": "Auto fängt an mit A."
+    "text": "Auf Englisch heißt der Zug "
   },
   {
     "key": "fd0eafab54f7756c",
@@ -3995,14 +3995,14 @@
     "text": "Zähle alle Sterne zusammen."
   },
   {
-    "key": "ff35a23574dfaf7a",
+    "key": "ff49231e4fffb83e",
     "lang": "de",
-    "text": "Höre noch einmal genau hin: Auto."
+    "text": "Höre noch einmal genau hin: das Eis."
   },
   {
-    "key": "ffab81977bdc28f6",
+    "key": "ffc5b7f659566a5f",
     "lang": "de",
-    "text": "Wo ist Stern? Tippe auf das richtige Bild."
+    "text": "Womit fängt das Wort Orange an? Tippe auf den Anfangsbuchstaben."
   },
   {
     "key": "fff84d01c70d14c5",

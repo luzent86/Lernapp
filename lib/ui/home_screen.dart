@@ -86,19 +86,27 @@ class _HomeScreenState extends State<HomeScreen> {
           children: [
             LayoutBuilder(builder: (context, c) {
               final wide = c.maxWidth > c.maxHeight;
-              final saurio = Column(
-                mainAxisAlignment: MainAxisAlignment.center,
+              // FittedBox: Saurio, Fortschritt und Video-Knopf schrumpfen
+              // gemeinsam, damit sie nie in die Lernwelten hineinragen.
+              final saurioColumn = Column(
+                mainAxisSize: MainAxisSize.min,
                 children: [
                   GestureDetector(
                     onTap: () => setState(() => _mood = SaurioMood.hop),
                     child: Saurio(
                       mood: _mood,
-                      size: wide ? c.maxHeight * 0.4 : c.maxWidth * 0.4,
+                      size: wide ? c.maxHeight * 0.3 : c.maxWidth * 0.3,
                     ),
                   ),
                   const SizedBox(height: 8),
                   if (reward != null) _RewardProgress(reward: reward, onTap: _openRewards),
                 ],
+              );
+              final saurio = Padding(
+                padding: const EdgeInsets.all(8),
+                child: Center(
+                  child: FittedBox(fit: BoxFit.scaleDown, child: saurioColumn),
+                ),
               );
               final grid = _WorldGrid(
                 worlds: visible,
